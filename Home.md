@@ -10,18 +10,19 @@ Welcome to the DLSW wiki!
 - [설치](#설치)
 - [프로젝트 구조](#프로젝트-구조)
 - [UI 가이드](#ui-가이드)
-    - [Data Labeling](https://github.com/zihos/DLSW/wiki/%5BGUI-01%5D-Label-Tab)
-    - [Model Training](https://github.com/zihos/DLSW/wiki/%5BGUI-02%5D-Train-Tab)
-    - [Inference](https://github.com/zihos/DLSW/wiki/%5BGUI-03%5D-Infer-Tab)
+    - [Label 탭 (Data Labeling)](https://github.com/zihos/DLSW/wiki/%5BGUI-01%5D-Label-Tab)
+    - [Train 탭 (Model Training)](https://github.com/zihos/DLSW/wiki/%5BGUI-02%5D-Train-Tab)
+    - [Infer 탭 (Inference)](https://github.com/zihos/DLSW/wiki/%5BGUI-03%5D-Infer-Tab)
 
 ### 빠른 시작
 1. 저장소 클론: `git clone https://github.com/zihos/DLSW.git && cd DLSW`
-2. (옵션) Conda 환경: `conda create -n dlsw python=3.10 -y && conda activate dlsw`
+2. Conda 환경: `conda create -n dlsw python=3.10 -y && conda activate dlsw`
 3. PyTorch(CUDA 12.8) 설치: `pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128`
-4. 나머지 의존성: `pip install PySide6 pillow ultralytics albumentations`
-5. 선택 의존성: ONNX/OpenVINO, SAM 등 필요 시 README의 추가 설치 참고
-6. 실행: `python main.py`
-7. 첫 화면에서 프로젝트 생성 또는 열기 → Label/Train/Infer 탭으로 이동
+4. 나머지 의존성: 
+    - `pip install PySide6 pillow ultralytics albumentations`
+    - ONNX/OpenVINO, SAM 등 README 참고하여 설치
+5. 실행: `python main.py`
+6. 첫 화면에서 프로젝트 생성 또는 열기 → Label/Train/Infer 탭으로 이동
 
 ### 설치
 - 지원 환경: Python 3.10+, CUDA 12.8+, PyTorch 2.8+, NVIDIA GPU 권장
@@ -45,7 +46,7 @@ Welcome to the DLSW wiki!
 
 ### UI 가이드
 - 시작 페이지: 최근 프로젝트 목록, 새 프로젝트/열기 버튼
-- Label 탭: 박스·폴리곤·Smart Polygon 라벨링, 증강 미리보기, 상태바 메시지
+- [Label 탭](https://github.com/zihos/DLSW/wiki/%5BGUI-01%5D-Label-Tab): 박스·폴리곤·Smart Polygon 라벨링, 증강 미리보기, 상태바 메시지
 - Train 탭: 하이퍼파라미터 설정, 학습 실행/중단, 로그/체크포인트 확인
 - Infer 탭: 단일 이미지/폴더/비디오/웹캠 모드, 오버레이 저장, JSON 내보내기
 - 상단 메뉴: Project(프로젝트 열기), Settings(환경설정), Help → Wiki(위키 링크)
