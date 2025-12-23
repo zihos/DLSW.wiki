@@ -47,7 +47,7 @@ Welcome to the DLSW wiki!
 ### UI 가이드
 - 시작 페이지: 최근 프로젝트 목록, 새 프로젝트/열기 버튼
 - [Label 탭](https://github.com/zihos/DLSW/wiki/%5BGUI-01%5D-Label-Tab): 박스·폴리곤·Smart Polygon 라벨링, 증강 미리보기, 상태바 메시지
-- Train 탭: 하이퍼파라미터 설정, 학습 실행/중단, 로그/체크포인트 확인
-- Infer 탭: 단일 이미지/폴더/비디오/웹캠 모드, 오버레이 저장, JSON 내보내기
+- [Train 탭](https://github.com/zihos/DLSW/wiki/%5BGUI-02%5D-Train-Tab): 하이퍼파라미터 설정, 학습 실행/중단, 로그/체크포인트 확인
+- [Infer 탭](https://github.com/zihos/DLSW/wiki/%5BGUI-03%5D-Infer-Tab): 단일 이미지/폴더/비디오/웹캠 모드, 오버레이 저장, JSON 내보내기
 - 상단 메뉴: Project(프로젝트 열기), Settings(환경설정), Help → Wiki(위키 링크)
 
