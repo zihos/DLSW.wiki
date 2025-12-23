@@ -2,7 +2,9 @@
 
 >  
 
-1. Data Import
+## 1. Data Import
+
+### Image Import
     - Image Import
         `Import Images` 버튼을 눌러 이미지 데이터 불러오기
 
@@ -17,8 +19,9 @@
         프로젝트에 포함할 이미지들 선택해서 업로드
 
 
-2. Data Labeling
-    - Meta Data
-    - Object Detection (BBox)
-    - Instance Segmentation (Mask)
-3. New Dataset Export
+## 2. Data Labeling
+### Meta Data
+### Object Detection을 위한 BBox 라벨링 하기
+### Instance Segmentation을 위한 Mask 라벨링 하기
+
+## 3. New Dataset Export
