@@ -4,7 +4,7 @@
 
 ## 1. Data Import
 
-### 1-1. Image Import
+### [1] Image Import
 
 |<img width="600" alt="image" src="https://github.com/user-attachments/assets/a6924b80-486d-4b60-9d65-bdbe30716688" /> |
 |:--:|
@@ -17,8 +17,8 @@
 
 
 ## 2. Data Labeling
-### Meta Data
-### Object Detection을 위한 BBox 라벨링 하기
-### Instance Segmentation을 위한 Mask 라벨링 하기
+### [1] Meta Data
+### [2] Object Detection을 위한 BBox 라벨링 하기
+### [3] Instance Segmentation을 위한 Mask 라벨링 하기
 
 ## 3. New Dataset Export
