@@ -4,7 +4,7 @@
 
 ## 1. Data Import
 
-### Image Import
+### 1-1. Image Import
 
 |<img width="600" alt="image" src="https://github.com/user-attachments/assets/a6924b80-486d-4b60-9d65-bdbe30716688" /> |
 |:--:|
