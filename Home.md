@@ -45,7 +45,7 @@ Welcome to the DLSW wiki!
   - `runs/`: 학습/추론 결과(체크포인트, 로그, 예측)
 
 ### UI 가이드
-- 시작 페이지: 최근 프로젝트 목록, 새 프로젝트/열기 버튼
+- [시작 페이지](https://github.com/zihos/DLSW/wiki/%5BGUI-00%5D-Start-Page): 최근 프로젝트 목록, 새 프로젝트/열기 버튼
 - [Label 탭](https://github.com/zihos/DLSW/wiki/%5BGUI-01%5D-Label-Tab): 박스·폴리곤·Smart Polygon 라벨링, 증강 미리보기, 상태바 메시지
 - [Train 탭](https://github.com/zihos/DLSW/wiki/%5BGUI-02%5D-Train-Tab): 하이퍼파라미터 설정, 학습 실행/중단, 로그/체크포인트 확인
 - [Infer 탭](https://github.com/zihos/DLSW/wiki/%5BGUI-03%5D-Infer-Tab): 단일 이미지/폴더/비디오/웹캠 모드, 오버레이 저장, JSON 내보내기
