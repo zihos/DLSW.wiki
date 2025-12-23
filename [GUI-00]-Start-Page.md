@@ -6,11 +6,11 @@
 ### 1. Create Project
 
 |<img width="800" alt="image" src="https://github.com/user-attachments/assets/b6f44160-a993-4616-baac-992b35f28e43" />|
-|:-:|
+|:--:|
 |Create Project 버튼을 눌러 새로운 프로젝트 생성을 시작합니다.|
-|:-:|
+|:--:|
 |<img width="416" height="155" alt="image" src="https://github.com/user-attachments/assets/9a5cbeca-f397-4447-8e79-89ddf0b58345" />|
-|:-:|
+|:--:|
 |Project 명을 입력하여 프로젝트를 생성합니다.|
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/4cf0425c-d829-4ac4-b2f6-c77339d31d09" />
