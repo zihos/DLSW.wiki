@@ -94,5 +94,6 @@
 | <img width="650" alt="image" src="https://github.com/user-attachments/assets/a044be28-2d2c-4f74-b972-45428299eaeb" /> | <img width="650" alt="image" src="https://github.com/user-attachments/assets/8ad2e40a-01aa-4ee3-b817-a6dc40bae3cb" /> |
 |:--:|:--:|
 |Instance Segmentation을 위한 새로운 프로젝트를 생성합니다. | 새로운 프로젝트를 열고, 라벨링할 이미지들을 로드하고, 클래스를 추가합니다. |
+| <img width="650" alt="image" src="https://github.com/user-attachments/assets/8ad2e40a-01aa-4ee3-b817-a6dc40bae3cb" /> | <img width="650" alt="image" src="https://github.com/user-attachments/assets/a044be28-2d2c-4f74-b972-45428299eaeb" /> | 
 
 ## 3. New Dataset Export
