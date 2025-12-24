@@ -11,32 +11,40 @@
 |<img width="650" alt="image" src="https://github.com/user-attachments/assets/4daff656-aced-4161-bd08-5da2f6c1ce69" />|
 |:--|
 |`Import Images` 버튼을 눌러 이미지 데이터 불러오기 |
-|<img width="800" alt="image" src="https://github.com/user-attachments/assets/5dfaf23f-542c-43e1-b15a-fff01b953d55" />|
+|<img width="800" alt="image" src="https://github.com/user-attachments/assets/75967942-25a4-4ad7-8f52-db1844c37423" />|
 |프로젝트에 포함할 이미지들 선택해서 업로드|
 |(1) 업로드 된 이미지를 필터링 하는 기능 <br> - **All** (업로드한 모든 이미지 작업줄에 표시) <br> - **Labeled** (작업줄의 이미지들 중 라벨링이 된 이미지만 필터링) <br> - **Unlabeled** (작업줄의 이미지들 중 라벨링이 안 된 이미지만 필터링)|
 |(2) 불러온 이미지를 관리하는 작업줄 <br> - 각 이미지 파일명 선택시 중앙 캔버스(GraphicsView)에서 이미지 확인 가능 <br> - `Ctrl` 누른 채 이미지 다중 선택 가능|
 |(3) 선택된 이미지를 우클릭하여 작업 리스트에서 삭제 및 우클릭하여 전체 이미지 삭제 가능|
+|(4) 현재 캔버스에 로드된 이미지의 파일 명 및 (현재 이미지 순서 / 전체 이미지 개수)|
+|(5) 현재 프로젝트 이름|
+|(6) 현재 선택된 Label Tool 모드|
 
 
 ## 2. Data Labeling
 ### [1] Setting
 #### Class 추가하기
-|<img width="800" alt="image" src="https://github.com/user-attachments/assets/b0231981-7a60-4254-b965-686e327575e3" />|
+|<img width="800" alt="image" src="https://github.com/user-attachments/assets/fca6d72f-f4f1-4947-bdcf-5abcc371e1d2" />|
 |:--|
-|라벨링할 클래스 이름 입력 후 `+` 버튼을 눌러 클래스 추가하기|
+|(1) 라벨링할 클래스 이름 입력 후 `+` 버튼을 눌러 클래스 추가하기. 프로젝트 내 전체 이미지 중 각 클래스 주석의 개수 현황을 괄호 안의 숫자로 표현|
+|(2) 현재 캔버스에 로드된 이미지에 라벨링 된 주석 (annotation)의 현황. 클래스별로 각각 몇 개의 주석이 있는지 괄호 안의 숫자로 표현|
+
 #### Label Tool 설명
 |<img width="800" alt="image" src="https://github.com/user-attachments/assets/928761d3-16ea-4474-9f82-7184a207568e" />|
 |:--|
 
-|Icon| 설명|
-|:--|:--|
-|✋ **Select (V)**|`선택 모드` 입니다. 생성한 바운딩 박스 (BBox)의 위치를 조정할 수 있습니다. 키보드 단축키 `K`|
-| ▢ **Rectangle (R)**|`바운딩박스 모드` 입니다. 바운딩 박스 (BBox)를 생성할 수 있습니다. 원하는 위치에 마우스를 드래그하여 BBox를 생성합니다. 키보드 단축키 `R`|
-| ⭔ **Polygon (P)**|`폴리곤 모드` 입니다. 폴리곤 (마스크/Mask)를 생성할 수 있습니다. 원하는 영역 지정을 위해 점을 찍어 Mask를 생성합니다. 키보드 단축키 `P`|
-|🧠 **Smart Polygon (SAM)**|Instance Segmentation 모델인 [SAM](https://github.com/facebookresearch/segment-anything)을 활용한 자동 마스킹 모드인 `스마트 폴리곤 모드` 입니다. <br> 우클릭하여 자동 마스킹의 프롬프트를 `point` 또는 `bbox`로 설정할 수 있습니다.|
-|🧹 **Erase (E)**|`지우개 모드` 입니다. 생성한 BBox 및 Mask들을 지우개 모드에서 선택하면 선택한 BBox 및 Mask를 삭제할 수 있습니다. 키보드 단축키 `E`|
-| ↶ **Undo**|`실행 취소`입니다. 키보드 단축키 `Ctrl+Z)|
-| ↷ **Redo**|`되돌리기` 입니다. 키보드 단축키 `Ctrl+Shift+Z`|
+|Icon|Mode|설명|
+|:--:|:--|:--|
+| ✋|**Select (V)**|`선택 모드` 입니다. 생성한 바운딩 박스 (BBox)의 위치를 조정할 수 있습니다. 키보드 단축키 `K`|
+| ▢ |**Rectangle (R)**|`바운딩박스 모드` 입니다. 바운딩 박스 (BBox)를 생성할 수 있습니다. 원하는 위치에 마우스를 드래그하여 BBox를 생성합니다. 키보드 단축키 `R`|
+| ⭔ |**Polygon (P)**|`폴리곤 모드` 입니다. 폴리곤 (마스크/Mask)를 생성할 수 있습니다. 원하는 영역 지정을 위해 점을 찍어 Mask를 생성합니다. 키보드 단축키 `P`|
+| 🧠|**Smart Polygon (SAM)**|Instance Segmentation 모델인 [SAM](https://github.com/facebookresearch/segment-anything)을 활용한 자동 마스킹 모드인 `스마트 폴리곤 모드` 입니다. <br> 우클릭하여 자동 마스킹의 프롬프트를 `point` 또는 `bbox`로 설정할 수 있습니다.|
+| 🧹|**Erase (E)**|`지우개 모드` 입니다. 생성한 BBox 및 Mask들을 지우개 모드에서 선택하면 선택한 BBox 및 Mask를 삭제할 수 있습니다. 키보드 단축키 `E`|
+| ↶ |**Undo**|`실행 취소`입니다. 키보드 단축키 `Ctrl+Z)|
+| ↷ |**Redo**|`되돌리기` 입니다. 키보드 단축키 `Ctrl+Shift+Z`|
+| ◀ |**Prev**|`이전 이미지` 입니다. 이전 이미지를 캔버스에 띄웁니다. 키보드 단축키 `A` 또는 `왼쪽 방향키`|
+| ▶ |**Next**|`다음 이미지` 입니다. 다음 이미지를 캔버스에 띄웁니다. 키보드 단축키 `D` 또는 `오른쪽 방향키`|
+| 💾|**Save**| `저장` 입니다. 현재까지의 데이터 라벨링을 `annotation.json`에 저장합니다. 키보드 단축키 `Ctrl+S`|
 
 ### [2] Object Detection을 위한 BBox 라벨링 하기
 ### [3] Instance Segmentation을 위한 Mask 라벨링 하기
