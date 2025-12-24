@@ -35,7 +35,7 @@
 
 |Icon|Mode|설명|
 |:--:|:--|:--|
-| ✋|**Select (V)**|`선택 모드` 입니다. 생성한 바운딩 박스 (BBox)의 위치를 조정할 수 있습니다. 키보드 단축키 `K`|
+| ✋|**Select (V)**|`선택 모드` 입니다. 생성한 바운딩 박스 (BBox)의 위치 및 크기를 조정할 수 있습니다. 키보드 단축키 `K`|
 | ▢ |**Rectangle (R)**|`바운딩박스 모드` 입니다. 바운딩 박스 (BBox)를 생성할 수 있습니다. 원하는 위치에 마우스를 드래그하여 BBox를 생성합니다. 키보드 단축키 `R`|
 | ⭔ |**Polygon (P)**|`폴리곤 모드` 입니다. 폴리곤 (마스크/Mask)를 생성할 수 있습니다. 원하는 영역 지정을 위해 점을 찍어 Mask를 생성합니다. 키보드 단축키 `P`|
 | 🧠|**Smart Polygon (SAM)**|Instance Segmentation 모델인 [SAM](https://github.com/facebookresearch/segment-anything)을 활용한 자동 마스킹 모드인 `스마트 폴리곤 모드` 입니다. <br> 우클릭하여 자동 마스킹의 프롬프트를 `point` 또는 `bbox`로 설정할 수 있습니다.|
