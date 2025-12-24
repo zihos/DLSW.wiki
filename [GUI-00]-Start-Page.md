@@ -10,7 +10,7 @@
 |Create Project 버튼을 눌러 새로운 프로젝트 생성을 시작합니다.|
 |<img width="416" height="155" alt="image" src="https://github.com/user-attachments/assets/9a5cbeca-f397-4447-8e79-89ddf0b58345" />|
 |Project 명을 입력하여 프로젝트를 생성합니다.|
-|<img width="800" alt="image" src="https://github.com/user-attachments/assets/4cf0425c-d829-4ac4-b2f6-c77339d31d09" />|
+|<img width="800" alt="image" src="https://github.com/user-attachments/assets/e15be999-50b2-444b-a62d-3b8728f31374" />|
 |위의 화면에 진입하면 프로젝트 생성 완료입니다.|
 
 
@@ -27,5 +27,7 @@
 |:--:|
 |<img width="800" alt="image" src="https://github.com/user-attachments/assets/4fa2c36c-2d2c-418a-9447-cf25bdc3ee0e" />|
 |`Open Project`버튼 눌러서 기존 프로젝트 리스트 중 작업하고자 하는 프로젝트 찾아서 열기|
+|<img width="800" alt="image" src="https://github.com/user-attachments/assets/e15be999-50b2-444b-a62d-3b8728f31374" />|
+|위의 화면에 진입하면 프로젝트 생성 완료입니다.|
 
 
