@@ -6,14 +6,17 @@
 
 ### [1] Image Import
 
-|<img width="600" alt="image" src="https://github.com/user-attachments/assets/a6924b80-486d-4b60-9d65-bdbe30716688" /> |
+|<img width="650" alt="image" src="https://github.com/user-attachments/assets/4daff656-aced-4161-bd08-5da2f6c1ce69" />|
 |:--:|
 |`Import Images` 버튼을 눌러 이미지 데이터 불러오기 |
 
 
-|<img width="600" alt="image" src="https://github.com/user-attachments/assets/87a1e343-7860-4429-b7b3-e8287897c21a" /> |
-|:--:|
-|프로젝트에 포함할 이미지들 선택해서 업로드 |
+|<img width="650" alt="image" src="https://github.com/user-attachments/assets/5dfaf23f-542c-43e1-b15a-fff01b953d55" />|
+|:--|
+|프로젝트에 포함할 이미지들 선택해서 업로드|
+|(1) 업로드 된 이미지를 필터링 하는 기능 <br> - All (업로드한 모든 이미지 작업줄에 표시) <br> - Labeled (작업줄의 이미지들 중 라벨링이 된 이미지만 필터링) <br> - Unlabeled (작업줄의 이미지들 중 라벨링이 안 된 이미지만 필터링)|
+|(2) 불러온 이미지를 관리하는 작업줄 <br> - 각 이미지 파일명 선택시 중앙 캔버스(GraphicsView)에서 이미지 확인 가능 <br> - `Ctrl` 누른 채 이미지 다중 선택 가능|
+|(3) 선택된 이미지를 우클릭하여 작업 리스트에서 삭제 및 우클릭하여 전체 이미지 삭제 가능|
 
 
 ## 2. Data Labeling
