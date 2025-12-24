@@ -19,10 +19,24 @@
 
 
 ## 2. Data Labeling
-### [1] Class 추가하기
+### [1] Setting
+#### Class 추가하기
 |<img width="800" alt="image" src="https://github.com/user-attachments/assets/b0231981-7a60-4254-b965-686e327575e3" />|
 |:--|
 |라벨링할 클래스 이름 입력 후 `+` 버튼을 눌러 클래스 추가하기|
+#### Label Tool 설명
+|<img width="800" alt="image" src="https://github.com/user-attachments/assets/928761d3-16ea-4474-9f82-7184a207568e" />|
+|:--|
+
+|Icon| 설명|
+|:--|:--|
+|✋ **Select (V)**|`선택 모드` 입니다. 생성한 바운딩 박스 (BBox)의 위치를 조정할 수 있습니다. 키보드 단축키 `K`|
+| ▢ **Rectangle (R)**|`바운딩박스 모드` 입니다. 바운딩 박스 (BBox)를 생성할 수 있습니다. 원하는 위치에 마우스를 드래그하여 BBox를 생성합니다. 키보드 단축키 `R`|
+| ⭔ **Polygon (P)**|`폴리곤 모드` 입니다. 폴리곤 (마스크/Mask)를 생성할 수 있습니다. 원하는 영역 지정을 위해 점을 찍어 Mask를 생성합니다. 키보드 단축키 `P`|
+|🧠 **Smart Polygon (SAM)**|Instance Segmentation 모델인 [SAM](https://github.com/facebookresearch/segment-anything)을 활용한 자동 마스킹 모드인 `스마트 폴리곤 모드` 입니다. <br> 우클릭하여 자동 마스킹의 프롬프트를 `point` 또는 `bbox`로 설정할 수 있습니다.|
+|🧹 **Erase (E)**|`지우개 모드` 입니다. 생성한 BBox 및 Mask들을 지우개 모드에서 선택하면 선택한 BBox 및 Mask를 삭제할 수 있습니다. 키보드 단축키 `E`|
+| ↶ **Undo**|`실행 취소`입니다. 키보드 단축키 `Ctrl+Z)|
+| ↷ **Redo**|`되돌리기` 입니다. 키보드 단축키 `Ctrl+Shift+Z`|
 
 ### [2] Object Detection을 위한 BBox 라벨링 하기
 ### [3] Instance Segmentation을 위한 Mask 라벨링 하기
