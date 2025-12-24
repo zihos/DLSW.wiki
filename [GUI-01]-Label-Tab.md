@@ -98,4 +98,32 @@
 |<img width="650" alt="image" src="https://github.com/user-attachments/assets/d1db7e09-2dfd-41b7-8cda-1cffe3e7534a" />| 
 |새로운 프로젝트를 열고, 라벨링할 이미지들을 로드하고, 클래스를 추가합니다. |
 
+#### 폴리곤 (Mask) 그리기
+1. 툴 박스에서 Polygon (Mask) 도구 선택하고 라벨링 하고자 하는 클래스를 오른쪽 클래스 리스트에서 선택
+2. 캔버스에서 마스킹 할 객체의 테두리를 점찍어 마스크 생성
+3. 마지막 점 찍은 후 `Enter`를 누르면 도형이 자동으로 닫힘
+4. 생성 즉시 선택 상태가 되며, 우측 클래스 리스트에서 다른 클래스 클릭시 해당 클래스로 라벨 변경 가능
+
+| <img width="650" alt="image" src="https://github.com/user-attachments/assets/96af9db9-66bf-4daf-9ffd-77bb8ec2d4dd" /> | <img width="650" alt="image" src="https://github.com/user-attachments/assets/e426f078-b9c6-427f-8069-894d1f2d0ad1" />|
+|:--:|:--:|
+| <img width="650" alt="image" src="https://github.com/user-attachments/assets/2c174e51-1340-45ea-a6a8-1bacf00a7b40" /> | <img width="650" alt="image" src="https://github.com/user-attachments/assets/be197258-fd3c-49f1-93fa-824617c8c106" /> |
+
+
+#### 스마트 폴리곤 모드로 자동 마스킹 생성하기
+
+1. 툴 박스에서 Smart Polygon (SAM) 도구를 선택
+2. 기본 설정인 Point Prompt로 Masking할 곳 마우스 올려서 마스킹 영역 체크하기. 
+3. 마스킹 영역이 Point Prompt로 분리가 잘 안되는 경우는 툴박스에서 Smart Polygon 우클릭 후에 Box Prompt 선택하여 BBox영역으로 영역 선택하여 마스킹 생성하기
+4. 마스킹을 이루는 Point의 개수를 조절하여 마스킹의 복잡도 조절하기
+
+<img width="1031" height="590" alt="image" src="https://github.com/user-attachments/assets/00793274-bab4-4984-93cc-f744646fe6e2" />
+<img width="868" height="508" alt="image" src="https://github.com/user-attachments/assets/0954b322-6abc-428b-aa6d-ad481cdb61c2" />
+<img width="867" height="505" alt="image" src="https://github.com/user-attachments/assets/67a761e5-9427-43bf-bc9e-0444284b83b5" />
+<img width="868" height="501" alt="image" src="https://github.com/user-attachments/assets/676f42ab-a754-4148-b425-b17e28278647" />
+<img width="782" height="497" alt="image" src="https://github.com/user-attachments/assets/5d776377-4af6-45d7-8dd2-c47e77331aa6" />
+
+
+
+
+
 ## 3. New Dataset Export
