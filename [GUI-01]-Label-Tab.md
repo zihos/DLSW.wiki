@@ -144,17 +144,78 @@
 1. 이동/크기 조정: 툴박스에서 Select 도구 (단축키 `V`) 선택한뒤 편집하고자 하는 마스크 선택 후 각 포인트들의 핸들을 드래그하여 조절
 2. 회전: 툴박스에서 Select 도구 선택 후 회전하고자 하는 마스크 선택. 회전 핸들을 드래그하여 각도 조절
 3. 삭제: 선택 후 `Delete`키
-4. 복제: 선택 후 `Ctrl+C`, `Ctrl+V`키
+4. 복제: 툴박스에서 Select 도구로 마스크 선택 후 우클릭 후 `Duplicate` 또는 `Ctrl+C`, `Ctrl+V`키
 5. 다중 선택: `Ctrl+클릭`하여 여러 박스 선택. 다중 선택 후 복제 가능
+6. 포인트 추가 및 삭제: 툴박스에서 Select 도구 선택 후 편집하고자하는 마스크를 선택하고 포인트 수정 위치에서 우클릭 후 포인트 추가 및 삭제
+7. Flip: 툴박스에서 Select 도구로 마스크 선택 후 우클릭하여 1) 좌우 반전 `Flip Horizontal` 2) 상하 반전 `Flip Vertical` 선택
+8. 마스크 순서 편집: 툴박스에서 Select 도구로 마스크 선택 후 우클릭하여 1) 맨 앞으로 `Bring to Front` 2) 맨 뒤로 `Send to Back` 선택
 
 |<img width="650" alt="image" src="https://github.com/user-attachments/assets/78823b57-ce64-4f23-ad69-f59e082c2c64" />|<img width="650" alt="image" src="https://github.com/user-attachments/assets/996d5dfc-78fa-4230-84f3-dffcf35a4abc" />|
 |:--:|:--:|
 |포인트 핸들 조절하여 마스크 조정 예시| 회전 핸들 드래그하여 마스크 조정 예시|
-|<img width="650" alt="image" src="https://github.com/user-attachments/assets/a2dbe014-8e76-4992-a519-d66a8e37c518" />| <img width="650" alt="image" src="https://github.com/user-attachments/assets/dee7051f-b16a-43e4-98cc-a3da2df89c0e" />|
-|마스크 복제 예시| 회전 핸들 및 포인트 핸들 조정하여 복제된 마스크 조정 예시|
+|<img width="650" alt="image" src="https://github.com/user-attachments/assets/a2dbe014-8e76-4992-a519-d66a8e37c518" />| <img width="650" alt="image" src="https://github.com/user-attachments/assets/f0672232-6855-4de7-94e7-897cae928c77" />|
+|마스크 복제 예시| 포인트 추가 및 삭제 예시|
 
 
 
 ## 3. New Dataset Export
 
 데이터를 모두 라벨링 완료 후 모델 학습을 위한 데이터셋을 생성합니다.
+
+#### Dataset Export
+
+|<img width="800" alt="image" src="https://github.com/user-attachments/assets/781b9c05-a9c1-4dd1-9291-0fe56b66233d" />|
+|:--:|
+|`New Dataset Export`를 통해 데이터셋 생성을 시작합니다.|
+
+#### Dataset Configuration
+
+|<img width="800" alt="image" src="https://github.com/user-attachments/assets/533e04cc-ab7f-4857-9e54-e3ecb9b12f70" />|
+|:--|
+|1. Dataset 이름을 설정합니다. 데이터셋 저장의 기본 경로는 `DLSW/datasets/{Dataset name}`입니다. <br>2. Dataset의 task를 설정합니다. (Detect or Segment) <br>3. Dataset의 train:validation:test의 비율을 설정합니다. (default: 70:20:10) 비율의 합은 100%여야 합니다.|
+
+#### Dataset Augmentation
+|<img width="800" alt="image" src="https://github.com/user-attachments/assets/044b61a9-e5c8-4489-8379-b3a28baa23e0" />|
+|:--|
+|**Dataset 증강 (Data Augmentation)이 필요한 경우** <br>1. `Enable Dataset Augmentation`에 체크하여 Data Augmentation 설정을 활성화합니다.<br>2. Data Augmentation을 얼만큼 할지 설정합니다. 권장: 2-3배 <br>3. 각 Data Augmentation 세부 항목에 대한 설정을 조절합니다. <br>4. Data Augmentation이 적용된 후의 Train set의 크기를 확인합니다. <br>5. Augmentation 세부 항목 설정을 초기화 하고 다시 설정하고자 하는 경우 `Reset`을 눌러 설정을 초기화 합니다.|
+
+#### Augmentation Technique Details
+Augmentation | Description
+-- | --
+Horizontal Flip | 이미지를 좌우로 반전시켜 좌우 방향 변화에 대한 모델의 일반화 성능을 향상시킵니다.
+Vertical Flip | 이미지를 상하로 반전시켜 상하 방향 변화에 대한 강건성을 높입니다.
+90° Rotate (Clockwise) | 이미지를 시계 방향으로 90도 회전시켜 회전된 객체에 대한 인식을 개선합니다.
+90° Rotate (Counter-Clockwise) | 이미지를 반시계 방향으로 90도 회전시켜 다양한 회전 각도에 대한 학습을 돕습니다.
+Rotation ±deg | 지정한 각도 범위 내에서 이미지를 회전시켜 회전 불변성을 학습합니다.
+Scale (Crop) | 이미지를 확대하거나 축소한 후 크롭하여 다양한 객체 크기와 위치 변화를 시뮬레이션합니다.
+Shear ±deg | 이미지를 기울여 투영 변형을 적용함으로써 시점 변화에 대한 강건성을 높입니다.
+Grayscale (Probability) | 일정 확률로 이미지를 흑백으로 변환하여 색상 의존도를 낮춥니다.
+Hue Adjustment | 이미지의 색조(Hue)를 변경하여 조명 및 색상 변화에 대한 적응력을 향상시킵니다.
+Saturation Adjustment | 색상의 채도를 조절하여 다양한 색 강도 환경을 학습합니다.
+Brightness Adjustment | 이미지의 밝기를 조절하여 다양한 조명 조건을 모사합니다.
+Exposure Adjustment | 노출 값을 조정하여 과노출/저노출 환경에서의 성능을 개선합니다.
+Blur | 이미지에 블러를 적용하여 흐릿한 영상에서도 객체를 인식할 수 있도록 합니다.
+Noise | 이미지에 랜덤 노이즈를 추가하여 센서 노이즈나 품질 저하 상황에 대한 강건성을 높입니다.
+
+#### Export Dataset
+Dataset은 `~/DLSW/datasets/{dataset_name}` 디렉토리 아래에 아래와 같은 구조로 생성됩니다.
+
+<img width="498" height="142" alt="image" src="https://github.com/user-attachments/assets/53948156-da55-4479-965e-f713109945dc" />
+
+#### Dataset Directory Structure
+- `images/train`과 `labels/train`에 _aug1, _aug2가 붙은 증강 이미지/라벨이 포함되어 있습니다.
+- `val`, `test`는 원본만 있습니다.
+
+```
+{dataset_name}
+├── {dataset_name}.yaml
+├── images
+│   ├── train
+│   ├── val
+│   └── test
+└── labels
+    ├── train
+    ├── val
+    └── test
+```
+
