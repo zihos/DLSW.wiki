@@ -1,7 +1,7 @@
 모델 학습 탭입니다.
 
-- [Dataset Loading]()
-- [Training Parameters]()
+- [Dataset Loading](#1-dataset-loading)
+- [Training Parameters](#2-training-parameters)
 - [Model Training & Monitoring]()
 - [Model Export]()
 
