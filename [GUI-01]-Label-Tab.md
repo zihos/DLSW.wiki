@@ -2,6 +2,8 @@
 
 - [Data Import](#1-data-import)
 - [Data Labeling](#2-data-labeling)
+    - [BBox Labeling](#2-object-detection%EC%9D%84-%EC%9C%84%ED%95%9C-bbox-%EB%9D%BC%EB%B2%A8%EB%A7%81-%ED%95%98%EA%B8%B0)
+    - [Mask Labeling](#3-instance-segmentation을-위한-mask-라벨링-하기)
 - [New Dataset Export](#3-new-dataset-export)
 
 ## 1. Data Import
