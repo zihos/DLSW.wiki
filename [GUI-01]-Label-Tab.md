@@ -52,6 +52,29 @@
 - 삭제: `Delete`
 
 
+#### 저장하기
+- 프로젝트에 업로드한 이미지들은 `project 디렉토리/images/` 디렉토리에 복사되며, 원본 이미지는 원본 경로에 남아있습니다.
+- 바운딩 박스 라벨 정보는 `project 디렉토리/annotation.json`에 저장되며, 최종 접근 시간, 클래스 정보 등의 메타데이터는 `project 디렉토리/meta.json`에서 업데이트됩니다.
+- 라벨링 변경 사항은 자동 저장 (`project 디렉토리/annotation.json`)되며, 프로젝트별로 관리됩니다.
+- 클래스별 색상은 `project 디렉토리/meta.json`에서 [HEX 컬러코드](https://htmlcolorcodes.com/)로 설정 가능합니다.
+    ```
+      "classes": [
+        {
+          "name": "caster_block",
+          "color": "#FF0000"
+        },
+        {
+          "name": "nylon_caster",
+          "color": "#00FF48"
+        }
+      ],
+    ```
+
+#### 전체 삭제
+현재까지의 모든 작업을 삭제하고 프로젝트를 처음 상태로 되돌려 처음부터 다시 시작할 수 있습니다.
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/fe17f510-9573-4854-96e6-51d8a942b058" />
+
+
 ### [2] Object Detection을 위한 BBox 라벨링 하기
 
 바운딩 박스 라벨링을 진행할 프로젝트를 생성하고, 위의 과정을 참고하여 이미지를 로드합니다.
@@ -69,24 +92,15 @@
 
 
 #### 편집 및 삭제
-| <img width="650" alt="image" src="https://github.com/user-attachments/assets/9c1c8032-2c93-4f55-a7f5-770943cfb2f4" /> | <img width="650" alt="image" src="https://github.com/user-attachments/assets/63f8c2af-3478-4b81-a379-dc827ee934a3" /> |
-|:--:|:--:|
-|다중 선택 예시|다중 복제 예시|
 
 1. 이동/크기 조정: 툴박스에서 Select 도구 선택한뒤 편집하고자 하는 바운딩 박스 선택 후 모서리 핸들을 드래그하여 조절
 2. 삭제: 선택 후 `Delete`키
 3. 복제: 선택 후 `Ctrl+C`, `Ctrl+V`키
 4. 다중 선택: `Ctrl+클릭`하여 여러 박스 선택. 다중 선택 후 복제 가능
 
-#### 저장하기
-- 프로젝트에 업로드한 이미지들은 `project 디렉토리/images/` 디렉토리에 복사되며, 원본 이미지는 원본 경로에 남아있습니다.
-- 바운딩 박스 라벨 정보는 `project 디렉토리/annotation.json`에 저장되며, 최종 접근 시간, 클래스 정보 등의 메타데이터는 `project 디렉토리/meta.json`에서 업데이트됩니다.
-- 라벨링 변경 사항은 자동 저장 (`project 디렉토리/annotation.json`)되며, 프로젝트별로 관리됩니다.
-- 클래스별 색상은 `project 디렉토리/meta.json`에서 HEX 컬러코드로 설정 가능합니다.
-
-#### 전체 삭제
-현재까지의 모든 작업을 삭제하고 프로젝트를 처음 상태로 되돌려 처음부터 다시 시작할 수 있습니다.
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/fe17f510-9573-4854-96e6-51d8a942b058" />
+| <img width="650" alt="image" src="https://github.com/user-attachments/assets/9c1c8032-2c93-4f55-a7f5-770943cfb2f4" /> | <img width="650" alt="image" src="https://github.com/user-attachments/assets/63f8c2af-3478-4b81-a379-dc827ee934a3" /> |
+|:--:|:--:|
+|다중 선택 예시|다중 복제 예시|
 
 
 ### [3] Instance Segmentation을 위한 Mask 라벨링 하기
@@ -113,16 +127,29 @@
 
 1. 툴 박스에서 Smart Polygon (SAM) 도구를 선택
 2. 기본 설정인 Point Prompt로 Masking할 곳 마우스 올려서 마스킹 영역 체크하기. 
-3. 마스킹 영역이 Point Prompt로 분리가 잘 안되는 경우는 툴박스에서 Smart Polygon 우클릭 후에 Box Prompt 선택하여 BBox영역으로 영역 선택하여 마스킹 생성하기
-4. 마스킹을 이루는 Point의 개수를 조절하여 마스킹의 복잡도 조절하기
+3. 마스크의 점을 듬성듬성하게 생성하도록 슬라이드 바를 조절하여 마스크를 간단하게 생성하는 경우
+4. 마스크의 점을 촘촘하게 생성하도록 슬라이드 바를 조절하여 마스크를 정교하게 생성하는 경우
+5. 마스킹 영역이 Point Prompt로 분리가 잘 안되는 경우는 툴박스에서 Smart Polygon 우클릭 후에 Box Prompt 선택하여 BBox영역으로 영역 선택하여 마스킹 생성하기
+6. 마스킹 생성 완료
 
-<img width="1031" height="590" alt="image" src="https://github.com/user-attachments/assets/00793274-bab4-4984-93cc-f744646fe6e2" />
-<img width="868" height="508" alt="image" src="https://github.com/user-attachments/assets/0954b322-6abc-428b-aa6d-ad481cdb61c2" />
-<img width="867" height="505" alt="image" src="https://github.com/user-attachments/assets/67a761e5-9427-43bf-bc9e-0444284b83b5" />
-<img width="868" height="501" alt="image" src="https://github.com/user-attachments/assets/676f42ab-a754-4148-b425-b17e28278647" />
-<img width="782" height="497" alt="image" src="https://github.com/user-attachments/assets/5d776377-4af6-45d7-8dd2-c47e77331aa6" />
+|<img width="650" alt="image" src="https://github.com/user-attachments/assets/00793274-bab4-4984-93cc-f744646fe6e2" />|<img width="650" alt="image" src="https://github.com/user-attachments/assets/0954b322-6abc-428b-aa6d-ad481cdb61c2" />|
+|:--:|:--:|
+|<img width="650" alt="image" src="https://github.com/user-attachments/assets/387bd244-60c2-4050-9749-65d513f0cdd0" />|<img width="650" alt="image" src="https://github.com/user-attachments/assets/972adf7a-09cc-4eae-972d-a6f68ae7d03b" />
+|<img width="650" alt="image" src="https://github.com/user-attachments/assets/7c23d673-f930-4093-8f3d-c977e3c37567" />|<img width="650" alt="image" src="https://github.com/user-attachments/assets/8e0ba9f9-a011-479d-ad53-52536f7d7efa" />|
 
+#### 편집 및 삭제
 
+1. 이동/크기 조정: 툴박스에서 Select 도구 (단축키 `V`) 선택한뒤 편집하고자 하는 마스크 선택 후 각 포인트들의 핸들을 드래그하여 조절
+2. 회전: 툴박스에서 Select 도구 선택 후 회전하고자 하는 마스크 선택. 회전 핸들을 드래그하여 각도 조절
+3. 삭제: 선택 후 `Delete`키
+4. 복제: 선택 후 `Ctrl+C`, `Ctrl+V`키
+5. 다중 선택: `Ctrl+클릭`하여 여러 박스 선택. 다중 선택 후 복제 가능
+
+|<img width="650" alt="image" src="https://github.com/user-attachments/assets/78823b57-ce64-4f23-ad69-f59e082c2c64" />|<img width="650" alt="image" src="https://github.com/user-attachments/assets/996d5dfc-78fa-4230-84f3-dffcf35a4abc" />|
+|:--:|:--:|
+|포인트 핸들 조절하여 마스크 조정 예시| 회전 핸들 드래그하여 마스크 조정 예시|
+|<img width="650" alt="image" src="https://github.com/user-attachments/assets/a2dbe014-8e76-4992-a519-d66a8e37c518" />| <img width="650" alt="image" src="https://github.com/user-attachments/assets/dee7051f-b16a-43e4-98cc-a3da2df89c0e" />|
+|마스크 복제 예시| 회전 핸들 및 포인트 핸들 조정하여 복제된 마스크 조정 예시|
 
 
 
