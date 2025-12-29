@@ -1,5 +1,10 @@
+모델 학습 탭입니다.
+
+
 **Train Tab Overview**
 
 |<img width="1000" alt="image" src="https://github.com/user-attachments/assets/b5ed8475-2e42-486d-b91e-2f651d0a07eb" />|
 |:--|
-|1. 앞서 생성한 데이터셋 로드하기. `*.yaml`파일 로드.<br>2. `*.yaml`파일 로드 후 데이터셋 분포를 통해 데이터가 잘 불러와졌는지 체크.<br>3. 모델의 학습 진행율 및 로스와 평가 지표 값 트래킹<br>4. 학습 관련 파라미터 설정.<br>5. 모델 학습 시작 및 중단 버튼. <br>6. 모델 학습 현황 체크. (현재 로스 및 평가지표 수치와 베스트 수치 체크)<br>7. 학습 완료된 모델 추출|
+|**왼쪽 패널**<br>1. `Load Dataset`: `data.yaml` 경로 입력/선택. <br>2. `Dataset Preview`: 클래스 목록/개수, 이미지 수, 클래스별 라벨 수 미리보기.<br>**가운데 패널**<br>3. `Progress`: 모델  학습 진행률 표시바, `Logs`: 학습 로그 출력(에포크/손실/메트릭).<br>**오른쪽 패널**<br>4. `Training Parameters`: 태스크 선택(Object Detection/Instance Segmentation), 모델·imgsz·epochs·batch·workers·device·name, cache/augment/resume 옵션 설정.<br>5. `Model Training`: Train Start / Stop 버튼. <br>6. `Training Information`: 현재/최고 에포크, 손실, mAP(피트니스), seg loss 표시. `Show Chart`: 진행 중/완료 후 손실·mAP 차트 팝업. <br>7. `Export Model`: 학습된 모델 내보내기|
+
+
