@@ -7,7 +7,7 @@
 
 **Train Tab Overview**
 
-|<img width="1000" alt="image" src="https://github.com/user-attachments/assets/b5ed8475-2e42-486d-b91e-2f651d0a07eb" />|
+|<img width="1000" alt="image" src="https://github.com/user-attachments/assets/18bec278-b28f-4ac6-89c3-2c30e7c074ea" />|
 |:--|
 |**왼쪽 패널**<br>1. `Load Dataset`: `data.yaml` 경로 입력/선택. <br>2. `Dataset Preview`: 클래스 목록/개수, 이미지 수, 클래스별 라벨 수 미리보기.<br>**가운데 패널**<br>3. `Progress`: 모델  학습 진행률 표시바, `Logs`: 학습 로그 출력(에포크/손실/메트릭).<br>**오른쪽 패널**<br>4. `Training Parameters`: 태스크 선택(Object Detection/Instance Segmentation), 모델·imgsz·epochs·batch·workers·device·name, cache/augment/resume 옵션 설정.<br>5. `Model Training`: Train Start / Stop 버튼. <br>6. `Training Information`: 현재/최고 에포크, 손실, mAP(피트니스), seg loss 표시. `Show Chart`: 진행 중/완료 후 손실·mAP 차트 팝업. <br>7. `Export Model`: 학습된 모델 내보내기|
 
@@ -56,6 +56,13 @@
 > 설정 후 `Training Parameters` 패널에서 값을 다시 확인하고, 필요한 경우 데이터/모델 경로가 올바른지 점검합니다.
 
 ### 3. Model Training & Monitoring
+
+* 파라미터 확인 후 `Train Start` 클릭.
+* Augmentation 설정 다이얼로그에서 하이퍼파라미터 조정 (선택) 후 `OK` 클릭하여 모델 학습 시작.  
+* 가운데 패널 `Progress`로 진행률, `Logs`로 에포크/손실/메트릭을 모니터링.
+* 오른쪽 `Training Information`에서 현재/최고 mAP, seg loss, 에포크 정보를 확인.
+* `Show Chart`로 손실·피트니스(mAP) 트렌드 그래프 확인.
+* 필요 시 `Stop`으로 중단.
 
 #### Object Detection
 
