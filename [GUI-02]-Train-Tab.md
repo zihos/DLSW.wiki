@@ -14,7 +14,7 @@
 ### 1. Dataset Loading
 
 
-<img width="1056" height="487" alt="image" src="https://github.com/user-attachments/assets/ef86cf02-7d8a-4d5a-969c-17c5ef919848" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/ef86cf02-7d8a-4d5a-969c-17c5ef919848" />
 
 1. 라벨링이 완료된 프로젝트 준비(annotations.json, meta.json 포함).
 2. `data.yaml` 생성 후 경로 확인.
