@@ -57,7 +57,26 @@
 
 ### 3. Model Training & Monitoring
 
+#### Object Detection
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/c8f83a67-25d6-4de7-9a9b-bce36101dd45" />
+
+
+#### Instance Segmentation
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/2efdd2a8-3770-41ca-a239-5b176cfc6811" />
+
+
+
+
+
 ### 4. Model Export
 
+#### Object Detection
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/d218a819-c6c4-4b65-a5ba-1e5c373efbab" />
 
 
+#### Instance Segmentation
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/ca0cee5c-d6a7-4a64-a266-bd13bc5ea33c" />
