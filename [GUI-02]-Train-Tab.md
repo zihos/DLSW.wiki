@@ -25,12 +25,35 @@
 
 ### 2. Training Parameters
 
+- [1] 태스크: `Object Detection` / `Instance Segmentation` 선택.
+#### Object Detection (객체 탐지)
+
+<img width="360" height="462" alt="image" src="https://github.com/user-attachments/assets/48fb19a7-31f1-4637-9fdf-2e3e6f874d3a" />
+
+- [2] `model`: 사용할 가중치 파일(예: `yolov8n.pt`). 사전학습/기존 체크포인트를 지정합니다.
+- [3] `imgsz`: 학습 입력 해상도. 높을수록 성능↑, VRAM/시간 비용↑.
+- [4] `epochs`: 전체 학습 반복 횟수. 데이터/자원에 맞게 조정.
+- [5] `batch`: 배치 크기. VRAM에 맞춰 조정(너무 크면 Out of Memory Error 발생).
+- [6] `workers`: 데이터 로더 쓰레드 수. 디스크 속도/CPU에 맞춰 설정.
+- [7] `device`: GPU 인덱스 또는 `cpu`. 예: `0` 또는 `0,1`.
+- [8] `name`: 결과 폴더 접두어(`~/DLSW/runs/detect/<name>*`).
+- [9] 기타 설정들
+    - `cache`: 이미지 캐싱 사용 여부(로딩 속도↑, 메모리 사용↑).
+    - `augment`: 모델 측면에서의 기본 증강 사용 여부. 해제하면 원본 위주 학습.
+    - `resume`: 이전 체크포인트에서 이어서 학습.
+
+#### Instance Segmentation (객체 분할)
+
 <img width="360" height="344" alt="image" src="https://github.com/user-attachments/assets/c4b2193f-5ea5-4060-856c-55250482d010" />
 
-- 태스크: Object Detection / Instance Segmentation 선택.
-- Detection 설정: `model`(예: yolov8n.pt), `imgsz`, `epochs`, `batch`, `workers`, `device`, `name`, `cache`, `augment`, `resume`.
-- Segmentation 설정: 모델 사이즈(n/s/m/l/x), `imgsz`, `epochs`, `batch`, `device`, `name`.
-- 오른쪽 `Training Parameters` 패널에서 값 입력 후 확인합니다.
+- [2] `model size`: 사전 정의된 모델 크기(n/s/m/l/x). 크기↑ → 성능↑, VRAM/시간 비용↑.
+- [3] `imgsz`: 학습 입력 해상도. 마스크 품질에 영향, VRAM 고려.
+- [4] `epochs`: 학습 반복 횟수.
+- [5] `batch`: 배치 크기.
+- [6] `device`: GPU 인덱스 또는 `cpu`.
+- [7] `name`: 결과 폴더 접두어(`runs/segment/<name>*`).
+
+> 설정 후 `Training Parameters` 패널에서 값을 다시 확인하고, 필요한 경우 데이터/모델 경로가 올바른지 점검합니다.
 
 ### 3. Model Training & Monitoring
 
