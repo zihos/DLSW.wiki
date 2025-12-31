@@ -13,13 +13,26 @@
 
 ### 1. Dataset Loading
 
+학습을 시작하기 전에, 라벨링이 완료된 프로젝트에서 생성된 `{dataset_name}.yaml` 파일이 존재해야합니다. 이 파일에는 이미지 경로, 클래스 목록 등 학습에 필요한 정보들이 포함되어있습니다.
+
+
+1. 좌측 상단의 `Load Dataset` 영역에서 `data.yaml`파일의 경로를 입력하거나, `Browse` 버튼을 통해 파일을 선택할 수 있습니다.
+2. 파일 탐색기가 열리면, 학습에 사용할 데이터셋 폴더로 이동한 뒤, `data.yaml` 파일을 선택합니다. 일반적으로 `~/DLSW/datasets/{dataset_name}/`에 존재합니다.
+3. 우측 상단의 `Open` 버튼을 클릭하여 선택을 확정하고, yaml 파일을 읽어 데이터셋을 로드합니다. 데이터셋 로딩이 완료되면 우측의 이미지 처럼  `Dataset Preview` 패털에 데이터셋 요약 정보가 표시됩니다.
+
+    * 클래스 목록 (Classes)
+    * Train/Val/Test 이미지 개수 및 비율
+    * 클래스 별 라벨 개수 (Labels / Class)
+
 
 |<img height="350" alt="image" src="https://github.com/user-attachments/assets/ef86cf02-7d8a-4d5a-969c-17c5ef919848" />|<img height="350" alt="image" src="https://github.com/user-attachments/assets/42b16f55-ea50-495d-b11e-a38b024b0f7b" />|
 |:--|--:|
 
-1. 라벨링이 완료된 프로젝트 준비(annotations.json, meta.json 포함).
-2. `data.yaml` 생성 후 경로 확인.
-3. 왼쪽 `Load Dataset`에서 `data.yaml` 경로 입력/선택 → Dataset Preview에서 클래스/이미지 통계를 확인합니다.
+> **Dataset Preiview**가 비어있거나 로딩에 실패하는 경우, 아래 항목을 먼저 확인하세요. 
+> - `data.yaml` 에 지정된 `train/val/test` 경로가 실제 폴더 구조와 일치하는 지
+> - `images/` 및 `labels/` 폴더가 존재하는지
+> - 클래스 수 (`nc`) 와 클래스 이름 목록 (`names`)이 올바른지
+
 
 
 ### 2. Training Parameters
