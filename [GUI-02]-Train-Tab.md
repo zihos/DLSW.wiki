@@ -57,6 +57,7 @@
 
 ### 3. Model Training & Monitoring
 
+#### Model Training
 * 파라미터 확인 후 `Train Start` 클릭.
 * Augmentation 설정 다이얼로그에서 하이퍼파라미터 조정 (선택) 후 `OK` 클릭하여 모델 학습 시작.  
 * 가운데 패널 `Progress`로 진행률, `Logs`로 에포크/손실/메트릭을 모니터링.
@@ -64,26 +65,93 @@
 * `Show Chart`로 손실·피트니스(mAP) 트렌드 그래프 확인.
 * 필요 시 `Stop`으로 중단.
 
-#### Object Detection
+#### Model Monitoring
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/c8f83a67-25d6-4de7-9a9b-bce36101dd45" />
+1. **Progress bar** 모델 학습의 전체 진행 상황을 시각적으로 확인할 수 있는 영역으로, 학습이 시작되면 설정된 전체 에폭 대비 현재 학습 진행률이 실시간으로 표시됩니다.
+2. **Training Log Window** 모델이 학습을 수행하는 동안의 상세 로그가 출력되는 영역으로, 각 에폭마다 GPU 메모리 사용량, loss 값, precision, recall, mAP 등 주요 학습 지표가 순차적으로 기록되어 학습 상태를 실시간으로 모니터링 할 수 있습니다. <br> 이 로그는 결과 폴더에 `results.csv` 로 저장됩니다.
+3. **Training Information Panel** 현재 모델 학습 상태를 요약하여 보여주는 영역입니다.
+   * 현재 에폭(Current epoch)
+   * 현재 loss 및 segmentation/detection loss
+   * 현재 mAP(fitness) 값
+   * 최적 성능을 기록한 에폭(Best epoch)과 해당 시점의 mAP
 
-
-#### Instance Segmentation
-
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/2efdd2a8-3770-41ca-a239-5b176cfc6811" />
-
-
-
-
-
-### 4. Model Export
-
-#### Object Detection
-
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/d218a819-c6c4-4b65-a5ba-1e5c373efbab" />
+   `Show Chart` 버튼을 클릭하면, 학습 과정 전반에 걸친 **Training Loss**와 **mAP 변화 추이**를 그래프로 확인할 수 있습니다.
+   일반적으로 학습이 정상적으로 진행되는 경우, **에폭이 증가함에 따라 loss는 감소하고 mAP는 점진적으로 증가**하는 경향을 보입니다.
 
 
-#### Instance Segmentation
+|<img width="1000" alt="image" src="https://github.com/user-attachments/assets/c8f83a67-25d6-4de7-9a9b-bce36101dd45" />|<img width="1000" alt="image" src="https://github.com/user-attachments/assets/2efdd2a8-3770-41ca-a239-5b176cfc6811" />|
+|:--:|:--:|
+|**Object Detection**|**Instance Segmentation**|
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/ca0cee5c-d6a7-4a64-a266-bd13bc5ea33c" />
+
+
+### 4. Training Results & Model Export
+
+학습이 완료되면, 학습 과정에서 생성된 모델 가중치 및 각종 결과 리포트가 `runs/` 하위 폴더에 자동으로 저장됩니다.
+로깅 창에는 학습 결과(모델 파일)의 저장 경로가 함께 출력되며, 일반적으로 다음 두 모델 파일이 생성됩니다.
+
+* `best.pt`: 학습 과정 중 **최고 성능(mAP)** 을 기록한 모델
+* `last.pt`: **마지막 에폭** 기준으로 저장된 모델
+
+또한 학습 성능 추이 그래프, 혼동 행렬(confusion matrix), 배치 시각화 이미지 등 학습 결과 분석에 필요한 산출물이 함께 저장됩니다.
+
+#### 결과 저장 폴더 구조 및 주요 산출물
+```text
+DLSW/
+├── dl_software/
+├── projects/
+└── runs/
+    └── {task}/
+        └── {run_name}/
+            ├── weights/
+            │   ├── best.pt
+            │   └── last.pt
+            ├── args.yaml
+            ├── results.csv
+            ├── results.png
+            ├── confusion_matrix.png
+            ├── confusion_matrix_normalized.png
+            ├── labels.jpg
+            ├── BoxF1_curve.png
+            ├── BoxP_curve.png
+            ├── BoxPR_curve.png
+            ├── BoxR_curve.png
+            ├── train_batch0.jpg
+            ├── train_batch1.jpg
+            ├── train_batch2.jpg
+            ├── ...
+            ├── val_batch0_labels.jpg
+            └── val_batch0_pred.jpg
+```
+
+* `{task}`: 학습 작업 유형 (예: `detect`, `segment` 등)
+* `{run_name}`: 사용자가 지정한 실행(run) 이름 또는 자동 생성된 run 폴더명 (예: `detect_run`, `train_run14` 등)
+
+**주요 산출물**
+
+* **`weights/`**
+
+  * `best.pt`: 학습 과정 중 최고 성능을 기록한 모델(일반적으로 배포/추론에 권장)
+  * `last.pt`: 학습이 종료된 마지막 에폭 기준 모델(추가 학습 재개 등에 활용)
+* **`args.yaml`**: 학습에 사용된 하이퍼파라미터 및 설정 정보
+* **`results.csv`**: 에폭별 학습/검증 지표 기록(예: loss, precision, recall, mAP 등)
+* **`results.png`**: 학습 과정에서의 Loss 및 mAP 변화 추이 그래프
+* **`confusion_matrix.png` / `confusion_matrix_normalized.png`**: 클래스별 혼동 행렬(정규화 포함)
+* **`Box*_curve.png`**: Precision/Recall/F1 등 성능 곡선(Detection에서 주로 사용)
+* **`train_batch*.jpg`**: 학습 배치 시각화 이미지(라벨/증강 적용 상태 확인)
+* **`val_batch*_labels.jpg` / `val_batch*_pred.jpg`**: 검증 데이터의 Ground Truth와 예측 결과 비교 이미지
+
+> 참고: 생성되는 결과 파일의 종류는 작업 유형(`{task}`) 및 모델 설정에 따라 일부 달라질 수 있습니다.
+
+#### 모델 Export
+
+`Export Model` 버튼을 클릭하면 학습된 모델을 ONNX, OpenVINO 등 다양한 포맷으로 변환하여 내보낼 수 있습니다.
+이를 통해 배포 환경 또는 외부 애플리케이션에서 모델을 활용할 수 있습니다.
+
+1. 학습 완료된 모델 가중치 파일의 저장 경로를 로깅 창에 출력
+2. 모델을 다양한 포맷으로 변환하여 지정된 경로로 내보내기
+
+|<img width="650" alt="image" src="https://github.com/user-attachments/assets/d218a819-c6c4-4b65-a5ba-1e5c373efbab" />|<img width="650" alt="image" src="https://github.com/user-attachments/assets/ca0cee5c-d6a7-4a64-a266-bd13bc5ea33c" />|
+|:--:|:--:|
+|**Objective Detection**|**Instance Segmentation**|
+
