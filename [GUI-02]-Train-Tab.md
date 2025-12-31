@@ -25,7 +25,7 @@
     * 클래스 별 라벨 개수 (Labels / Class)
 
 
-|<img height="350" alt="image" src="https://github.com/user-attachments/assets/ef86cf02-7d8a-4d5a-969c-17c5ef919848" />|<img height="350" alt="image" src="https://github.com/user-attachments/assets/42b16f55-ea50-495d-b11e-a38b024b0f7b" />|
+|<img height="300" alt="image" src="https://github.com/user-attachments/assets/ef86cf02-7d8a-4d5a-969c-17c5ef919848" />|<img height="300" alt="image" src="https://github.com/user-attachments/assets/42b16f55-ea50-495d-b11e-a38b024b0f7b" />|
 |:--|--:|
 
 > **Dataset Preiview**가 비어있거나 로딩에 실패하는 경우, 아래 항목을 먼저 확인하세요. 
