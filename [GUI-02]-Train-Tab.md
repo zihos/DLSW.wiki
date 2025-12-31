@@ -47,7 +47,7 @@
 
 #### Object Detection (객체 탐지)
 
-||<img width="360" height="462" alt="image" src="https://github.com/user-attachments/assets/48fb19a7-31f1-4637-9fdf-2e3e6f874d3a" />|
+||<img width="260" alt="image" src="https://github.com/user-attachments/assets/48fb19a7-31f1-4637-9fdf-2e3e6f874d3a" />|
 |:--:|:--|
 |[1]| 태스크: `Object Detection`|
 |[2]|`model`: 사용할 가중치 파일(예: `yolov8n.pt`). 사전학습/기존 체크포인트를 지정합니다.|
@@ -61,7 +61,7 @@
 
 #### Instance Segmentation (객체 분할)
 
-||<img width="360" height="344" alt="image" src="https://github.com/user-attachments/assets/c4b2193f-5ea5-4060-856c-55250482d010" />|
+||<img width="260" alt="image" src="https://github.com/user-attachments/assets/c4b2193f-5ea5-4060-856c-55250482d010" />|
 |:--:|:--|
 |[1]| 태스크: `Instance Segmentation`|
 |[2]|`model size`: 사전 정의된 모델 크기 `n/s/m/l/x`. 크기↑ → 성능↑, VRAM/시간 비용↑.|
