@@ -14,14 +14,13 @@
 ### 1. Dataset Loading
 
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/ef86cf02-7d8a-4d5a-969c-17c5ef919848" />
+|<img height="350" alt="image" src="https://github.com/user-attachments/assets/ef86cf02-7d8a-4d5a-969c-17c5ef919848" />|<img height="350" alt="image" src="https://github.com/user-attachments/assets/42b16f55-ea50-495d-b11e-a38b024b0f7b" />|
+|:--|--:|
 
 1. 라벨링이 완료된 프로젝트 준비(annotations.json, meta.json 포함).
 2. `data.yaml` 생성 후 경로 확인.
 3. 왼쪽 `Load Dataset`에서 `data.yaml` 경로 입력/선택 → Dataset Preview에서 클래스/이미지 통계를 확인합니다.
-4. 필요 모델 가중치(예: YOLOv8)와 GPU 환경을 준비합니다.
 
-<img width="346" height="322" alt="image" src="https://github.com/user-attachments/assets/42b16f55-ea50-495d-b11e-a38b024b0f7b" />
 
 ### 2. Training Parameters
 
