@@ -84,7 +84,7 @@
 |:--|:--|
 |`Export *.json` 버튼을 눌러 저장할 폴더 명 입력 후 `OK`버튼 클릭|저장할 `json`파일 명 입력 후 `Save`|
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/65c60ea1-2a50-4de9-b405-dc649f19018d" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/0341a9a9-3535-4016-bfe0-dd940ce09d17" />|
-|저장이 완료되면 결과 파일이 저장된 위치가 출력됩니다.|`*.json` 파일의 구조입니다. `class_id`, `class_name`, <br>`confidence`, `bbox`값이 저장되며, <br>bbox 형식은 `x1, y1, x2, y2`입니다.|
+|저장이 완료되면 결과 파일이 저장된 위치가 출력됩니다.|`*.json` 파일의 구조입니다. `class_id`, `class_name`, <br>`confidence`, `bbox`값이 저장되며, bbox 형식은 <br>`x1, y1, x2, y2`입니다.|
 
 #### Export `*.txt`
 
