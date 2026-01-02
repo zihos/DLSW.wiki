@@ -1,7 +1,3 @@
-Temp
-
-#### Infer Tab Overview
-
 모델 추론 탭입니다. 학습된 가중치(weight)를 선택한 뒤, 입력 이미지(또는 폴더)를 지정하여 **추론을 실행**하고, 결과를 **확인/필터링**한 후 **파일로 내보내기** `Export Results`까지 수행합니다.
 
 - [Model Inference](#1-inference)
@@ -75,6 +71,7 @@ Temp
 #### Instance Segmentation
 
 
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/0c34dee7-2f4c-4793-be1f-8af81471a058" />
 
 
 ---
