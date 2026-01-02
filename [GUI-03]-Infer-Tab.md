@@ -14,10 +14,13 @@ Temp
 |:--|
 |**왼쪽 패널**<br>1. `Model`: 추론에 사용할 가중치(weight) 파일 선택 및 task 확인(Object Detection / Instance Segmentation).<br>2. `Source`: 입력 데이터 모드 선택(예: Folder) 및 경로(path) 지정, 추론 대상 파일 목록 확인.<br>3. `Run Inference`: 선택한 모델과 입력 데이터로 추론 실행.<br><br>**가운데 패널**<br>4. `Preview`: 추론 결과 시각화(박스/라벨, 필요 시 마스크). 상단 네비게이션으로 파일 이동(예: 1/7).<br><br>**오른쪽 패널**<br>5. `Detections / Instances`: 예측 결과 테이블(ID, class, conf, 좌표 등) 확인.<br>6. `Display`: score(신뢰도 임계값) 등 표시 옵션 조정. 값 조정으로 결과 표시 기준을 빠르게 튜닝.<br>7. `Export Results`: 추론 결과 내보내기(예: `Export_json`, `Export_txt`, 필요 시 `export mask`).|
 
+---
 
 ### 1. Inference
 
 추론에 사용할 모델 가중치를 로드하고, 태스크를 설정합니다. 추론 할 소스 파일의 종류를 선택하고, 소스 파일을 업로드하여 추론 준비를 마칩니다. 마지막으로 `Run Inference`버튼을 클릭하여 소스 파일에 대한 모델 추론을 시작합니다.
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/53ad8822-9b41-4437-bb95-136fabaec67c" />
 
 1. **Load Model Weights:** Model 패널에서 `Browse` 버튼을 클릭하여 추론에 사용할 모델 가중치 (`weights`) 파일을 선택합니다. <br>일반적으로 Train Tab 에서 학습한 모델을 학습 결과가 저장된 디렉토리 (`.../weights/best.pt`)에서 찾아 업로드합니다. <br>
 그 밖의 ONNX 포맷의 모델은 `*.onnx` 파일을, OpenVINO 포맷의 모델은 `openvino` 디렉토리를 찾아 경로로 입력합니다.
@@ -31,7 +34,51 @@ Temp
     * `Folder`: 추론을 진행할 폴더 디렉토리를 파일 탐색기에서 열어 경로 내의 모든 이미지에 대하여 추론을 진행합니다.
 4. **Browse Images**: `Browse` 버튼을 눌러 위에서 선택한 모드에 맞게 경로를 파일 탐색기에서 불러옵니다. 아래의 파일 리스트에 경로 내 선택한 모드에 맞는 이미지들을 불러와 리스트업 합니다. 
 
-    <img width="800" alt="image" src="https://github.com/user-attachments/assets/53ad8822-9b41-4437-bb95-136fabaec67c" />
+---
+
+### 2. Results Display
+
+선택한 모델 (weights)과 입력 소스 (images) 를 기반으로 추론 (inference)을 수행하고, 그 결과를 원본 위에 시각화 (overlay) 합니다. 오른쪽 위의 `Detections / Instances` 패널에서는 추론 된 결과들을 테이블로 확인할 수 있으며, 오른쪽 아래의 `Display`패널에서 표시 옵션을 조절하여 결과를 필터링하여 화면에 출력할 수 있습니다.
+
+아래는 각각 **Object Detection(객체 검출)** 과 **Instance Segmentation(객체 분할)** 태스크를 진행하는 경우의 결과 시각화 방법에 대한 설명입니다.
+
+#### Object Detection
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/4988534f-9ff9-492e-a33f-d2a8e5c92593" />
+
+1. **Run Inference**: 좌측 하단의 `Run Inference` 버튼을 클릭하면, 현재 선택된 모델과 입력 파일에 대해 추론을 진행합니다. 추론이 완료되면 결과가 오버레이된 이미지, 검출 결과 리스트가 표시되며, 해당 결과를 `내보내기`할 수 있습니다.
+
+2. **Results Visualization**: 중앙 캔버스는 추론 결과를 원본 이미지 위에 직접 오버레이하여 확인할 수 있는 영역입니다.
+
+    * 이미지 위에 검출된 객체의 **Bounding Box** 가 그려지고, 박스 상단에는 **클래스명과 신뢰도(Confidence)** 가 표시됩니다.
+    * 상단의 `좌/우` 이동 버튼과 `현재/전체` 표시는 여러 이미지 (또는 여러 프레임) 결과를 **이전/다음**으로 넘겨 확인할 때 사용합니다. 키보드 방향키 (좌, 우)로도 이동이 가능합니다.
+    * 표시되는 결과는 우측의 Display패널에서 설정한 옵션 값에 따라 즉시 반영됩니다.
+
+3. **Detections/Instances**: 우측 상단의 Detections / Instances 테이블은 이미지에서 검출된 객체를 구조화하여 보여줍니다.
+
+    * 각 행은 하나의 검출 결과(인스턴스)를 의미합니다.
+    * 일반적으로 아래와 같은 정보를 포함합니다.
+
+        * `ID`: 검출 결과의 인덱스(식별 번호)
+        * `Class`: 예측된 클래스 라벨
+        * `Conf`: 예측된 클래스 라벨에 대한 신뢰도 (Confidence)
+        * `좌표 정보`: 박스 좌표 (`x1, y1, x2, y2`)
+    * 결과가 많을 경우 스크롤하여 전체 목록을 확인할 수 있습니다.
+
+4. **Display**: 우측 중단의 **Display** 영역은 결과 시각화 방식을 조정하는 옵션입니다.
+
+    * **score**: 결과를 표시할 **신뢰도 임계값(Threshold)** 입니다.
+      값을 올리면 낮은 신뢰도의 검출 결과가 숨겨지고, 값을 내리면 더 많은 결과가 표시됩니다.
+    * **mask α**: 마스크가 표시되는 작업(세그멘테이션/인스턴스 마스크 등)에서 **마스크 투명도(Alpha)** 를 조정합니다.
+      값이 클수록 마스크가 더 진하게 보이고, 값이 작을수록 더 투명하게 보입니다.
+
+#### Instance Segmentation
 
 
-<img width="360" height="437" alt="image" src="https://github.com/user-attachments/assets/bc8c5987-a6ba-41b6-9574-52638422edaa" />
+
+
+---
+
+### 3. Export Results
+
+
