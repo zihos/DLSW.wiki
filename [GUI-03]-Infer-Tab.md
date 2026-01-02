@@ -80,9 +80,16 @@
 
 #### Export `*.json`
 
-<img width="882" height="407" alt="image" src="https://github.com/user-attachments/assets/1bdc4449-c1b5-44b6-bd54-75e8e0b9dd1c" />
-<img width="750" height="519" alt="image" src="https://github.com/user-attachments/assets/fbe8c304-bb97-4d37-be5a-b1fa1653f7ff" />
-<img width="622" height="367" alt="image" src="https://github.com/user-attachments/assets/65c60ea1-2a50-4de9-b405-dc649f19018d" />
-<img width="901" height="784" alt="image" src="https://github.com/user-attachments/assets/0341a9a9-3535-4016-bfe0-dd940ce09d17" />
+|<img width="650" alt="image" src="https://github.com/user-attachments/assets/1bdc4449-c1b5-44b6-bd54-75e8e0b9dd1c" />|<img width="650" alt="image" src="https://github.com/user-attachments/assets/fbe8c304-bb97-4d37-be5a-b1fa1653f7ff" />|
+|:--|:--|
+|`Export *.json` 버튼을 눌러 저장할 폴더 명 입력 후 `OK`버튼 클릭|저장할 `json`파일 명 입력 후 `Save`|
+|<img width="650" alt="image" src="https://github.com/user-attachments/assets/65c60ea1-2a50-4de9-b405-dc649f19018d" />|<img width="650" alt="image" src="https://github.com/user-attachments/assets/0341a9a9-3535-4016-bfe0-dd940ce09d17" />|
+|저장이 완료되면 결과 파일이 저장된 위치가 출력됩니다.|`*.json` 파일의 구조입니다. `class_id`, `class_name`, `confidence`, `bbox`값이 저장되며, bbox 형식은 `x1, y1, x2, y2`입니다.|
 
+#### Export `*.txt`
+
+<img width="897" height="417" alt="image" src="https://github.com/user-attachments/assets/652bf28d-eba2-4a06-a267-1f9574a10b99" />
+<img width="625" height="391" alt="image" src="https://github.com/user-attachments/assets/afeb2dd9-5763-47e3-b0f4-1b901294c926" />
+<img width="671" height="273" alt="image" src="https://github.com/user-attachments/assets/b539f2e9-422e-45b1-9300-a32421deb293" />
+<img width="694" height="321" alt="image" src="https://github.com/user-attachments/assets/c3e0c674-9722-4341-9590-ca7077866228" />
 
