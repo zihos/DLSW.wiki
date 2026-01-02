@@ -78,4 +78,10 @@
 
 ### 3. Export Results
 
+#### Export `*.json`
+
+<img width="882" height="407" alt="image" src="https://github.com/user-attachments/assets/1bdc4449-c1b5-44b6-bd54-75e8e0b9dd1c" />
+<img width="750" height="519" alt="image" src="https://github.com/user-attachments/assets/fbe8c304-bb97-4d37-be5a-b1fa1653f7ff" />
+<img width="622" height="367" alt="image" src="https://github.com/user-attachments/assets/65c60ea1-2a50-4de9-b405-dc649f19018d" />
+
 
