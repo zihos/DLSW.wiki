@@ -29,9 +29,9 @@ Temp
     * `Current Image`: 현재 캔버스에 업로드되어있는 이미지에 대해서 추론을 진행합니다.
     * `Single Image`: 추론을 진행할 단일 이미지를 파일 탐색기에서 불러와 업로드하여 추론을 진행합니다.
     * `Folder`: 추론을 진행할 폴더 디렉토리를 파일 탐색기에서 열어 경로 내의 모든 이미지에 대하여 추론을 진행합니다.
-4. **Browse Images**: `Browse` 버튼을 눌러 위에서 선택한 모드에 맞게 경로를 파일 탐색기에서 불러옵니다.아래의 파일 리스트에 경로 내 선택한 모드에 맞는 이미지들을 불러와 리스트업 합니다. 
+4. **Browse Images**: `Browse` 버튼을 눌러 위에서 선택한 모드에 맞게 경로를 파일 탐색기에서 불러옵니다. 아래의 파일 리스트에 경로 내 선택한 모드에 맞는 이미지들을 불러와 리스트업 합니다. 
 
+    <img width="800" alt="image" src="https://github.com/user-attachments/assets/53ad8822-9b41-4437-bb95-136fabaec67c" />
 
-    <img width="650" alt="image" src="https://github.com/user-attachments/assets/a1afe218-e93d-44a7-b670-2f5b5b0e120a" />
 
 <img width="360" height="437" alt="image" src="https://github.com/user-attachments/assets/bc8c5987-a6ba-41b6-9574-52638422edaa" />
