@@ -128,7 +128,7 @@ Object Detection Task의 경우 `*.json` 형식과, `*.txt` 형식으로 결과�
 |:--|:--|
 |`Export *.txt` 버튼을 눌러 저장할 폴더 명 입력 후 `OK`버튼 클릭| 이미지 당 각각의 `*.txt` 파일이 설정한 위치에 저장됩니다.|
 |<img  alt="image" src="https://github.com/user-attachments/assets/b539f2e9-422e-45b1-9300-a32421deb293" />|<img alt="image" src="https://github.com/user-attachments/assets/c3e0c674-9722-4341-9590-ca7077866228" />|저장할 `json`파일 명 입력 후 `Save`|
-|설정한 위치에서 내보낸 `txt`파일들을 확인할 수 있습니다.|`txt`파일은 YOLO 형식으로 저장됩니다. `<class_id> <confidence> <x_center> <y_center> <width> <height>` 형식이며, 상자 좌표는 정규화된 `xywh`형식 (0에서 1사이) 입니다. <br>클래스 번호는 0부터 시작합니다.|
+|설정한 위치에서 내보낸 `txt`파일들을 확인할 수 있습니다.|`txt`파일은 YOLO 형식으로 저장됩니다. `<class_id> <confidence> <x_center> <y_center> <width> <height>` 형식이며, 상자 좌표는 정규화된 <br>`xywh`형식 (0에서 1사이) 입니다. 클래스 번호는 0부터 시작합니다.|
 
 #### Instance Segmentation
 
