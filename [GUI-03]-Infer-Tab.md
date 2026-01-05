@@ -145,7 +145,7 @@ Instance Segmentation Task의 경우 `*.json` 형식과, `*.txt` 형식, 그리�
 |:--|:--|
 |`Export *.json`버튼을 눌러 저장할 폴더 명 입력 후 `OK`버튼 클릭|저장할 `json`파일 명 입력 후 `Save`|
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/0f0b242f-f4e9-4b56-91e0-c59d89edf9e7" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/6b72860b-39a3-412d-8e4a-d0f70e7f604d" />|
-|저장이 완료되면 결과 파일이 저장된 위치가 출력됩니다.|`*.json`파일의 구조입니다. <br>`class_id`, `class_name`, `confidence(score)`, `bbox`값과 함께 mask를 이루는 점들이 `polygons`에 `[[x1, y1], [x2, y2], ..., [xn, yn]]` 형식으로 저장됩니다.|
+|저장이 완료되면 결과 파일이 저장된 위치가 출력됩니다.|`*.json`파일의 구조입니다. <br>`class_id`, `class_name`, `confidence(score)`, `bbox`값과 함께 <br>mask를 이루는 점들이 `polygons`에 `[[x1, y1], [x2, y2], ..., [xn, yn]]` 형식으로 저장됩니다.|
 
 
 
