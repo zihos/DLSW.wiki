@@ -169,6 +169,7 @@ Instance Segmentation Task의 경우 `*.json` 형식과, `*.txt` 형식, 그리�
 |<img width="1000" alt="image" src="https://github.com/user-attachments/assets/6c9daf75-d401-4cd2-9ada-074524ef284c" />|
 |`Instance-wise`를 선택한 경우 인스턴스 별로 분리되어 저장된 마스크 이미지를 확인할 수 있습니다.|
 
+---
 
 **To Do**
 
