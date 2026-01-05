@@ -71,7 +71,7 @@
 
 #### Instance Segmentation
 
-<img width="1390" height="899" alt="image" src="https://github.com/user-attachments/assets/673fbec1-9383-4c74-b149-cb58821ff67a" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/9be53bce-407d-4e08-85a1-9b8e1c22c114" />
 
 
 ---
