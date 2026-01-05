@@ -80,37 +80,58 @@
 
 ### 3. Export Results
 
-#### Export `*.json`
 
-|<img width="500" alt="image" src="https://github.com/user-attachments/assets/1bdc4449-c1b5-44b6-bd54-75e8e0b9dd1c" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/fbe8c304-bb97-4d37-be5a-b1fa1653f7ff" />|
+#### Object Detection
+
+Object Detection Task의 경우 `*.json` 형식과, `*.txt` 형식으로 결과를 내보낼 수 있습니다.
+* `JSON`파일의 경우 모든 결과가 하나의 파일에 통합되어, 이미지 파일 명을 `key`값으로 하여 `value`에 추론 결과들이 저장됩니다. 
+* `txt`파일의 경우 각 이미지에 대한 추론 결과가 각각의 `txt`파일에 생성되어 추론된 이미지 파일 개수만큼 결과 파일이 생성됩니다.
+
+**Export `*.json`**
+
+|<img width="650" alt="image" src="https://github.com/user-attachments/assets/1bdc4449-c1b5-44b6-bd54-75e8e0b9dd1c" />|<img width="650" alt="image" src="https://github.com/user-attachments/assets/fbe8c304-bb97-4d37-be5a-b1fa1653f7ff" />|
 |:--|:--|
 |`Export *.json` 버튼을 눌러 저장할 폴더 명 입력 후 `OK`버튼 클릭|저장할 `json`파일 명 입력 후 `Save`|
-|<img width="500" alt="image" src="https://github.com/user-attachments/assets/65c60ea1-2a50-4de9-b405-dc649f19018d" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/0341a9a9-3535-4016-bfe0-dd940ce09d17" />|
-|저장이 완료되면 결과 파일이 저장된 위치가 출력됩니다.|`*.json` 파일의 구조입니다. `class_id`, `class_name`, <br>`confidence`, `bbox`값이 저장되며, bbox 형식은 <br>`x1, y1, x2, y2`입니다.|
+|<img width="650" alt="image" src="https://github.com/user-attachments/assets/65c60ea1-2a50-4de9-b405-dc649f19018d" />|<img width="650" alt="image" src="https://github.com/user-attachments/assets/0341a9a9-3535-4016-bfe0-dd940ce09d17" />|
+|저장이 완료되면 결과 파일이 저장된 위치가 출력됩니다.|`*.json` 파일의 구조입니다. `class_id`, `class_name`, `confidence`, `bbox`값이 저장되며, bbox 형식은 `x1, y1, x2, y2`입니다.|
 
-#### Export `*.txt`
+**Export `*.txt`**
 
-|<img width="500" alt="image" src="https://github.com/user-attachments/assets/652bf28d-eba2-4a06-a267-1f9574a10b99" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/afeb2dd9-5763-47e3-b0f4-1b901294c926" />|
+|<img alt="image" src="https://github.com/user-attachments/assets/652bf28d-eba2-4a06-a267-1f9574a10b99" />|<img alt="image" src="https://github.com/user-attachments/assets/afeb2dd9-5763-47e3-b0f4-1b901294c926" />|
 |:--|:--|
 |`Export *.txt` 버튼을 눌러 저장할 폴더 명 입력 후 `OK`버튼 클릭| 이미지 당 각각의 `*.txt` 파일이 설정한 위치에 저장됩니다.|
-|<img width="500" alt="image" src="https://github.com/user-attachments/assets/b539f2e9-422e-45b1-9300-a32421deb293" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/c3e0c674-9722-4341-9590-ca7077866228" />|
-|설정한 위치에서 내보낸 `txt`파일들을 확인할 수 있습니다.|`txt`파일은 YOLO 형식으로 저장됩니다. `<class_id>` <br>`<confidence>` `<x_center>` `<y_center>` `<width>` <br>`<height>` 형식이며, 상자 좌표는 정규화된 `xywh`형식 <br>(0에서 1사이) 입니다. 클래스 번호는 0부터 시작합니다.|
+|<img  alt="image" src="https://github.com/user-attachments/assets/b539f2e9-422e-45b1-9300-a32421deb293" />|<img alt="image" src="https://github.com/user-attachments/assets/c3e0c674-9722-4341-9590-ca7077866228" />|저장할 `json`파일 명 입력 후 `Save`|
+|설정한 위치에서 내보낸 `txt`파일들을 확인할 수 있습니다.|`txt`파일은 YOLO 형식으로 저장됩니다. <br>`<class_id> <confidence> <x_center> <y_center> <width> <height>` 형식이며, 상자 좌표는 정규화된 xywh형식 (0에서 1사이) 입니다. 클래스 번호는 0부터 시작합니다.|
 
+#### Instance Segmentation
+
+Instance Segmentation Task의 경우 `*.json` 형식과, `*.txt` 형식, 그리고 `*.png` 형식으로 결과를 내보낼 수 있습니다.
+* `JSON`파일의 경우 모든 결과가 하나의 파일에 통합되며, 이미지 파일 명을 `key`값으로 하여 `value`에 추론 결과 값 및 polygon point 들이 저장됩니다.
+* `txt`파일의 경우 각 이미지에 대한 추론 결과가 각각의 `txt`파일에 생성되어 추론된 이미지 파일 개수만큼 결과 파일이 생성됩니다.
+* `png`파일의 경우 각 이미지에 대한 추론 결과인 마스킹이 이미지로 저장됩니다. 
+    * `class-wise`를 선택한 경우 클래스가 같은 객체의 마스크들을 하나의 이미지에 통합하여 저장합니다. 
+    * `instance wise`인 경우 각각의 인스턴스의 마스크 이미지를 따로 저장합니다.
+
+**Export `*.json`**
 
 
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/910a9ecc-2124-4495-ad49-e18a6f7284b7" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/b1a0e4dc-207d-43e1-941b-81480425e9c5" />|
 |:--|:--|
-|<img width="500" alt="image" src="https://github.com/user-attachments/assets/0f0b242f-f4e9-4b56-91e0-c59d89edf9e7" />|
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/6b72860b-39a3-412d-8e4a-d0f70e7f604d" />|
+|`Export *.json`버튼을 눌러 저장할 폴더 명 입력 후 `OK`버튼 클릭|
+|<img width="500" alt="image" src="https://github.com/user-attachments/assets/0f0b242f-f4e9-4b56-91e0-c59d89edf9e7" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/6b72860b-39a3-412d-8e4a-d0f70e7f604d" />|
+|저장이 완료되면 결과 파일이 저장된 위치가 출력됩니다.|`*.json`파일의 구조입니다. `class_id`, `class_name`, `confidence(score)`, `bbox`값과 함께 mask를 이루는 점들이 `polygons`에 `[[x1, y1], [x2, y2], ..., [xn, yn]]` 형식으로 저장됩니다.|
 
 
-<img width="920" height="429" alt="image" src="https://github.com/user-attachments/assets/7379bcdf-66d6-4d53-8d7b-47d0195a30cf" />
-<img width="647" height="399" alt="image" src="https://github.com/user-attachments/assets/496fe57f-8939-4bec-8277-930bcccb0a89" />
-<img width="677" height="301" alt="image" src="https://github.com/user-attachments/assets/ac2f5952-2f9d-416d-904f-9c6c713c631c" />
-<img width="917" height="798" alt="image" src="https://github.com/user-attachments/assets/437dc4fd-3cff-4de9-9eaf-30c3a96beeb6" />
 
-<img width="1036" height="426" alt="image" src="https://github.com/user-attachments/assets/50c3464e-49c5-46b0-94e9-9a3208e56879" />
-<img width="844" height="282" alt="image" src="https://github.com/user-attachments/assets/9b6395b9-32a4-4840-9c58-36fb9f75174f" />
-<img width="1222" height="715" alt="image" src="https://github.com/user-attachments/assets/613671d0-8ed4-4d3d-8dce-3f29ab9818a4" />
+**Export `*.txt`**
 
+|<img width="500" alt="image" src="https://github.com/user-attachments/assets/7379bcdf-66d6-4d53-8d7b-47d0195a30cf" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/496fe57f-8939-4bec-8277-930bcccb0a89" />|
+|:--|:--|
+|<img width="500" alt="image" src="https://github.com/user-attachments/assets/ac2f5952-2f9d-416d-904f-9c6c713c631c" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/437dc4fd-3cff-4de9-9eaf-30c3a96beeb6" />|
 
+**Export masks**
+
+|<img width="500" alt="image" src="https://github.com/user-attachments/assets/50c3464e-49c5-46b0-94e9-9a3208e56879" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/9b6395b9-32a4-4840-9c58-36fb9f75174f" />|
+|:--|:--|
+|
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/613671d0-8ed4-4d3d-8dce-3f29ab9818a4" />
