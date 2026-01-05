@@ -173,5 +173,5 @@ Instance Segmentation Task의 경우 `*.json` 형식과, `*.txt` 형식, 그리�
 
 **To Do**
 
-- [ ] Video Inference
-- [ ] Real time Inference
+- [ ] Video Inference 구현
+- [ ] Real time Inference 구현
