@@ -163,5 +163,8 @@ Instance Segmentation Task의 경우 `*.json` 형식과, `*.txt` 형식, 그리�
 |:--|:--|
 |`Export mask`버튼을 눌러 저장할 타입 선택 후 `OK`클릭|설정한 위치에서 각 이미지 파일명에 해당하는 폴더들을 확인할 수 있습니다.|
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/613671d0-8ed4-4d3d-8dce-3f29ab9818a4" />
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/6c9daf75-d401-4cd2-9ada-074524ef284c" />
+|<img width="1000" alt="image" src="https://github.com/user-attachments/assets/613671d0-8ed4-4d3d-8dce-3f29ab9818a4" />|
+|:--|
+|`Class-wise`를 선택한 경우 클래스 별로 분리되어 저장된 마스크 이미지를 확인할 수 있습니다.|
+|<img width="1000" alt="image" src="https://github.com/user-attachments/assets/6c9daf75-d401-4cd2-9ada-074524ef284c" />|
+|`Instance-wise`를 선택한 경우 인스턴스 별로 분리되어 저장된 마스크 이미지를 확인할 수 있습니다.|
