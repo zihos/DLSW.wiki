@@ -153,7 +153,9 @@ Instance Segmentation Task의 경우 `*.json` 형식과, `*.txt` 형식, 그리�
 
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/7379bcdf-66d6-4d53-8d7b-47d0195a30cf" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/496fe57f-8939-4bec-8277-930bcccb0a89" />|
 |:--|:--|
+|`Export *.txt`버튼을 눌러 저장할 폴더 명 입력 후 `OK` 클릭|이미지 별로 각각의 `*.txt`파일이 설정한 위치에 저장됩니다.|
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/ac2f5952-2f9d-416d-904f-9c6c713c631c" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/437dc4fd-3cff-4de9-9eaf-30c3a96beeb6" />|
+|설정한 위치에서 내보낸 `txt`파일들을 확인할 수 있습니다.|`txt`파일은  YOLO 형식으로 저장됩니다. `<class_id> <confidence> <x1> <y1> <x2> <y2> ... <xn> <yn>` 형식이며, 상자 좌표는 정규화된 0에서 1사이의 값 입니다. 클래스 번호는 0부터 시작합니다.|
 
 **Export masks**
 
