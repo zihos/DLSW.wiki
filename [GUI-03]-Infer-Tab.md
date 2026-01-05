@@ -71,10 +71,37 @@
 
 #### Instance Segmentation
 
+
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/9be53bce-407d-4e08-85a1-9b8e1c22c114" />
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/0bf61f98-cfe5-4cea-8fc6-694f5d0808bb" />
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/78627d5c-ea4f-4ac1-a525-875b89f742b5" />
+1. **Run Inference**: 좌측 하단의 `Run Inference` 버튼을 클릭하면, 현재 선택된 모델과 입력 파일에 대해 객체 분할에 대한 모델 추론을 진행합니다. 입력한 이미지에 대한 객체 분할 추론이 완료되면 각 객체에 대한 마스크가 오버레이된 이미지, 검출 결과 리스트가 표시되며, 해당 결과를 `Export (내보내기)`할 수 있습니다.
+
+2. **Results Visualization**: 중앙 캔버스는 추론 결과를 원본 이미지 위에 직접 오버레이하여 확인할 수 있는 영역입니다.
+
+    * Instance Segmentation 결과가 있을 경우 class별 이미지 위에 분할된 객체의 **Mask** 가 그려집니다.
+    * 상단의 `좌/우` 이동 버튼과 `현재/전체` 표시는 여러 이미지 (또는 여러 프레임) 결과를 **이전/다음**으로 넘겨 확인할 때 사용합니다. 키보드 방향키 (좌, 우)로도 이동이 가능합니다.
+    * 표시되는 결과는 우측의 Display 패널에서 설정한 옵션 값에 따라 즉시 반영됩니다.
+
+3. **Detections/Instances**: 우측 상단의 Detections / Instances 테이블은 이미지에서 검출된 객체를 구조화하여 보여줍니다.
+
+    |<img width="500" alt="image" src="https://github.com/user-attachments/assets/0bf61f98-cfe5-4cea-8fc6-694f5d0808bb" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/78627d5c-ea4f-4ac1-a525-875b89f742b5" />|
+    |:--:|:--:|
+    |`nylon_caster` 행 선택 결과| `nylon_caster` visualization 선택 해제 결과|
+
+    * 각 행은 검출된 클래스를 의미합니다.
+    * 테이블에서 특정 행을 선택하면, 선택된 행의 추론 결과가 중앙 캔버스에 빨간색 테두리로 표시되어 선택 상태를 확인할 수 있습니다.
+    * 일반적으로 아래와 같은 정보를 포함합니다.
+
+        * `ID`: 검출 결과의 인덱스(식별 번호)
+        * `Class`: 예측된 클래스 라벨
+        * `👁️ (체크박스)`: 해당 mask layer를 중앙 캔버스에서 표시할지 여부를 나타냅니다. 
+    * 결과가 많을 경우 스크롤하여 전체 목록을 확인할 수 있습니다.
+
+4. **Display**: 우측 중단의 **Display** 영역은 결과 시각화 방식을 조정하는 옵션입니다.
+
+    * **score**: 결과를 표시할 **신뢰도 임계값(Threshold)** 입니다.
+      값을 올리면 낮은 신뢰도의 검출 결과가 숨겨지고, 값을 내리면 더 많은 결과가 표시됩니다.
+    * **mask α**: 마스크 오버레이의 표시 강도 **마스크 투명도(Alpha)** 를 조정합니다. 값이 클수록 마스크가 더 진하게 보이고, 값이 작을수록 더 투명하게 보입니다.
 
 ---
 
