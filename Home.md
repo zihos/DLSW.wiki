@@ -26,8 +26,7 @@ Welcome to the DLSW wiki!
 
 ### 설치
 - 지원 환경: Python 3.10+, CUDA 12.8+, PyTorch 2.8+, NVIDIA GPU 권장
-- 필수 패키지: PySide6, pillow, ultralytics, albumentations
-- 선택 패키지: opencv-python, onnxruntime, onnx, openvino, segment-anything (Smart Polygon용)
+- 설치 패키지: PySide6, pillow, ultralytics, albumentations, opencv-python, onnxruntime, onnx, openvino, segment-anything (Smart Polygon용)
 - 모델 가중치: SAM 체크포인트 등은 `dl_software/models/`에 배치
 - 상세 단계와 버전은 README를 참고
 
