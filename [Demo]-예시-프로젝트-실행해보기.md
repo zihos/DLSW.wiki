@@ -48,6 +48,9 @@
 
 ### 6. Export Model
 
+<img width="1226" height="879" alt="image" src="https://github.com/user-attachments/assets/78a0e7d8-9337-4412-98a0-f5910a68ce11" />
+
+
 ---
 
 ## Instance Segmentation Demo
