@@ -40,7 +40,7 @@
 
 #### Object Detection
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/4988534f-9ff9-492e-a33f-d2a8e5c92593" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/926e8c3e-d3fd-4163-a27d-927e2531f68a" />
 
 1. **Run Inference**: 좌측 하단의 `Run Inference` 버튼을 클릭하면, 현재 선택된 모델과 입력 파일에 대해 추론을 진행합니다. 추론이 완료되면 결과가 오버레이된 이미지, 검출 결과 리스트가 표시되며, 해당 결과를 `내보내기`할 수 있습니다.
 
