@@ -30,5 +30,6 @@
 |<img width="800" alt="image" src="https://github.com/user-attachments/assets/e15be999-50b2-444b-a62d-3b8728f31374" />|
 |위의 화면에 진입하면 프로젝트 생성 완료입니다.|
 
+---
 
-Next Step: [데이터 라벨링 하기]([GUI-01]-Label-Tab)
+**Next Step: [데이터 라벨링 하기]([GUI-01]-Label-Tab)**
