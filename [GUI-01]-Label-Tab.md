@@ -22,6 +22,7 @@
 |(5) 현재 프로젝트 이름|
 |(6) 현재 선택된 Label Tool 모드|
 
+---
 
 ## 2. Data Labeling
 ### [1] Setting
@@ -156,7 +157,7 @@
 |<img width="650" alt="image" src="https://github.com/user-attachments/assets/a2dbe014-8e76-4992-a519-d66a8e37c518" />| <img width="650" alt="image" src="https://github.com/user-attachments/assets/f0672232-6855-4de7-94e7-897cae928c77" />|
 |마스크 복제 예시| 포인트 추가 및 삭제 예시|
 
-
+---
 
 ## 3. New Dataset Export
 
@@ -219,3 +220,4 @@ Dataset은 `~/DLSW/datasets/{dataset_name}` 디렉토리 아래에 아래와 같
     └── test
 ```
 
+**Next Step: [모델 학습하기]([GUI-02]-Train-Tab)**
