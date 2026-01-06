@@ -8,7 +8,7 @@
 
 |<img width="1000" alt="image" src="https://github.com/user-attachments/assets/0904d73e-e457-40a7-8100-dabe71362b57" />|
 |:--|
-|**왼쪽 패널**<br>1. `Model`: 추론에 사용할 가중치(weight) 파일 선택 및 task 확인(Object Detection / Instance Segmentation).<br>2. `Source`: 입력 데이터 모드 선택(예: Folder) 및 경로(path) 지정, 추론 대상 파일 목록 확인.<br>3. `Run Inference`: 선택한 모델과 입력 데이터로 추론 실행.<br><br>**가운데 패널**<br>4. `Preview`: 추론 결과 시각화(박스/라벨, 필요 시 마스크). 상단 네비게이션으로 파일 이동(예: 1/7).<br><br>**오른쪽 패널**<br>5. `Detections / Instances`: 예측 결과 테이블(ID, class, conf, 좌표 등) 확인.<br>6. `Display`: score(신뢰도 임계값) 등 표시 옵션 조정. 값 조정으로 결과 표시 기준을 빠르게 튜닝.<br>7. `Export Results`: 추론 결과 내보내기(예: `Export_json`, `Export_txt`, 필요 시 `export mask`).|
+|**왼쪽 패널**<br>1. `Model`: 추론에 사용할 가중치(weight) 파일 선택 및 task 확인(Object Detection / Instance Segmentation).<br>2. `Source`: 입력 데이터 모드 선택(예: Folder) 및 경로(path) 지정, 추론 대상 파일 목록 확인.<br>3. `Run Inference`: 선택한 모델과 입력 데이터로 추론 실행.<br><br>**가운데 패널**<br>4. `Preview`: 추론 결과 시각화(박스/라벨, 필요 시 마스크). 상단 네비게이션으로 파일 이동(예: 1/7).<br><br>**오른쪽 패널**<br>5. `Detections / Instances`: 예측 결과 테이블(ID, class, conf, 좌표 등) 확인.<br>6. `Display`: score(신뢰도 임계값) 등 표시 옵션 조정. 값 조정으로 결과 표시 기준을 빠르게 튜닝.<br>7. `Export Results`: 추론 결과 내보내기(예: `Export as json`, `Export as txt`, 필요 시 `Export masks`).|
 
 ---
 
@@ -143,7 +143,7 @@ Instance Segmentation Task의 경우 `*.json` 형식과, `*.txt` 형식, 그리�
 
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/92161d8d-33ec-4406-b280-4c929d0bd610" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/b1a0e4dc-207d-43e1-941b-81480425e9c5" />|
 |:--|:--|
-|`Export *.json`버튼을 눌러 저장할 폴더 명 입력 후 `OK`버튼 클릭|저장할 `json`파일 명 입력 후 `Save`|
+|`Exp. as json`버튼을 눌러 저장할 폴더 명 입력 후 `OK`버튼 클릭|저장할 `json`파일 명 입력 후 `Save`|
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/0f0b242f-f4e9-4b56-91e0-c59d89edf9e7" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/6b72860b-39a3-412d-8e4a-d0f70e7f604d" />|
 |저장이 완료되면 결과 파일이 저장된 위치가 출력됩니다.|`*.json`파일의 구조입니다. `class_id`, `class_name`, <br>`confidence(score)`, `bbox`값과 함께 mask를 이루는 점들이 <br>`polygons`에 `[[x1, y1], [x2, y2], ..., [xn, yn]]` <br>형식으로 저장됩니다.|
 
@@ -153,7 +153,7 @@ Instance Segmentation Task의 경우 `*.json` 형식과, `*.txt` 형식, 그리�
 
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/2139d33f-a9da-4087-b228-bbd60975736c" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/496fe57f-8939-4bec-8277-930bcccb0a89" />|
 |:--|:--|
-|`Export *.txt`버튼을 눌러 저장할 폴더 명 입력 후 `OK` 클릭|이미지 별로 각각의 `*.txt`파일이 설정한 위치에 저장됩니다.|
+|`Exp. as txt`버튼을 눌러 저장할 폴더 명 입력 후 `OK` 클릭|이미지 별로 각각의 `*.txt`파일이 설정한 위치에 저장됩니다.|
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/ac2f5952-2f9d-416d-904f-9c6c713c631c" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/437dc4fd-3cff-4de9-9eaf-30c3a96beeb6" />|
 |설정한 위치에서 내보낸 `txt`파일들을 확인할 수 있습니다.|`txt`파일은  YOLO 형식으로 저장됩니다. `<class_id>`<br>`<confidence> <x1> <y1> <x2> <y2> ... <xn> <yn>` <br>형식이며, 상자 좌표는 정규화된 0에서 1사이의 값 입니다. <br>클래스 번호는 0부터 시작합니다.|
 
@@ -161,7 +161,7 @@ Instance Segmentation Task의 경우 `*.json` 형식과, `*.txt` 형식, 그리�
 
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/9035c396-1a72-4a8b-b11a-b3e910bd1275" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/9b6395b9-32a4-4840-9c58-36fb9f75174f" />|
 |:--|:--|
-|`Export mask`버튼을 눌러 저장할 타입 선택 후 `OK`클릭|설정한 위치에서 각 이미지 파일명에 해당하는 폴더들을 확인할 수 있습니다.|
+|`Exp. masks`버튼을 눌러 저장할 타입 선택 후 `OK`클릭|설정한 위치에서 각 이미지 파일명에 해당하는 폴더들을 확인할 수 있습니다.|
 
 |<img width="1000" alt="image" src="https://github.com/user-attachments/assets/613671d0-8ed4-4d3d-8dce-3f29ab9818a4" />|
 |:--|
