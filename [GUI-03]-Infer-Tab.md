@@ -116,9 +116,9 @@ Object Detection Task의 경우 `*.json` 형식과, `*.txt` 형식으로 결과�
 
 #### Export as `*.json`
 
-|<img width="650" alt="image" src="https://github.com/user-attachments/assets/1bdc4449-c1b5-44b6-bd54-75e8e0b9dd1c" />|<img width="650" alt="image" src="https://github.com/user-attachments/assets/fbe8c304-bb97-4d37-be5a-b1fa1653f7ff" />|
+|<img width="650" alt="image" src="https://github.com/user-attachments/assets/09704e9e-82b9-43fa-8c98-174c316dd132" />|<img width="650" alt="image" src="https://github.com/user-attachments/assets/fbe8c304-bb97-4d37-be5a-b1fa1653f7ff" />|
 |:--|:--|
-|`Export *.json` 버튼을 눌러 저장할 폴더 명 입력 후 `OK`버튼 클릭|저장할 `json`파일 명 입력 후 `Save`|
+|`Exp. as json` 버튼을 눌러 저장할 폴더 명 입력 후 `OK`버튼 클릭|저장할 `json`파일 명 입력 후 `Save`|
 |<img width="650" alt="image" src="https://github.com/user-attachments/assets/65c60ea1-2a50-4de9-b405-dc649f19018d" />|<img width="650" alt="image" src="https://github.com/user-attachments/assets/0341a9a9-3535-4016-bfe0-dd940ce09d17" />|
 |저장이 완료되면 결과 파일이 저장된 위치가 출력됩니다.|`*.json` 파일의 구조입니다. `class_id`, `class_name`, <br>`confidence`, `bbox`값이 저장되며, bbox 형식은 <br>`x1, y1, x2, y2`입니다.|
 
