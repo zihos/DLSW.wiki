@@ -123,6 +123,7 @@
 
 ### 3. Export New Dataset
 
+<img width="1430" height="935" alt="image" src="https://github.com/user-attachments/assets/1e716d40-aa83-49aa-804b-614a320bd7f7" />
 
 ### 4. Train Model
 
