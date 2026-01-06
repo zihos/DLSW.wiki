@@ -72,7 +72,7 @@
 #### Instance Segmentation
 
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/9be53bce-407d-4e08-85a1-9b8e1c22c114" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/d7e35ad1-bc89-421f-8d17-b8104a4ac13d" />
 
 1. **Run Inference**: 좌측 하단의 `Run Inference` 버튼을 클릭하면, 현재 선택된 모델과 입력 파일에 대해 객체 분할에 대한 모델 추론을 진행합니다. 입력한 이미지에 대한 객체 분할 추론이 완료되면 각 객체에 대한 마스크가 오버레이된 이미지, 검출 결과 리스트가 표시되며, 해당 결과를 `Export (내보내기)`할 수 있습니다.
 
