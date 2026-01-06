@@ -159,7 +159,7 @@ Instance Segmentation Task의 경우 `*.json` 형식과, `*.txt` 형식, 그리�
 
 #### Export masks (png)
 
-|<img width="500" alt="image" src="https://github.com/user-attachments/assets/50c3464e-49c5-46b0-94e9-9a3208e56879" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/9b6395b9-32a4-4840-9c58-36fb9f75174f" />|
+|<img width="500" alt="image" src="https://github.com/user-attachments/assets/9035c396-1a72-4a8b-b11a-b3e910bd1275" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/9b6395b9-32a4-4840-9c58-36fb9f75174f" />|
 |:--|:--|
 |`Export mask`버튼을 눌러 저장할 타입 선택 후 `OK`클릭|설정한 위치에서 각 이미지 파일명에 해당하는 폴더들을 확인할 수 있습니다.|
 
