@@ -84,7 +84,7 @@
 
 3. **Detections/Instances**: 우측 상단의 Detections / Instances 테이블은 이미지에서 검출된 객체를 구조화하여 보여줍니다.
 
-    |<img width="500" alt="image" src="https://github.com/user-attachments/assets/0bf61f98-cfe5-4cea-8fc6-694f5d0808bb" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/78627d5c-ea4f-4ac1-a525-875b89f742b5" />|
+    |<img width="500" alt="image" src="https://github.com/user-attachments/assets/2e6a38f2-f33d-425d-b132-5a366c43f2fe" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/f618690e-6007-4cf9-9bc3-73b998b53bbf" />|
     |:--:|:--:|
     |`nylon_caster` 행 선택 결과| `nylon_caster` visualization 선택 해제 결과|
 
