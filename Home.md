@@ -10,9 +10,10 @@ Welcome to the DLSW wiki!
 - [설치](#설치)
 - [프로젝트 구조](#프로젝트-구조)
 - [UI 가이드](#ui-가이드)
-    - [Label 탭 (Data Labeling)](https://github.com/zihos/DLSW/wiki/%5BGUI-01%5D-Label-Tab)
-    - [Train 탭 (Model Training)](https://github.com/zihos/DLSW/wiki/%5BGUI-02%5D-Train-Tab)
-    - [Infer 탭 (Inference)](https://github.com/zihos/DLSW/wiki/%5BGUI-03%5D-Infer-Tab)
+    - [Start Page]([GUI-00]-Start-Page)
+    - [Label 탭 (Data Labeling)]([GUI-01]-Label-Tab)
+    - [Train 탭 (Model Training)]([GUI-02]-Train-Tab)
+    - [Infer 탭 (Inference)]([GUI-03]-Infer-Tab)
 
 ### 빠른 시작
 1. 저장소 클론: `git clone https://github.com/zihos/DLSW.git && cd DLSW`
