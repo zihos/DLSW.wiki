@@ -220,4 +220,6 @@ Dataset은 `~/DLSW/datasets/{dataset_name}` 디렉토리 아래에 아래와 같
     └── test
 ```
 
+---
+
 **Next Step: [모델 학습하기]([GUI-02]-Train-Tab)**
