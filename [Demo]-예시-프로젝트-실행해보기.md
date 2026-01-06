@@ -1,8 +1,8 @@
 ### Tasks
 
-[Object Detection](#object-detection-demo)
+[Object Detection Demo](#object-detection-demo)
 
-[Instance Segmentation](#instance-segmentation-demo)
+[Instance Segmentation Demo](#instance-segmentation-demo)
 
 ## Object Detection Demo
 ### 1. Upload Images
