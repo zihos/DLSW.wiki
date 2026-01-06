@@ -122,7 +122,7 @@ Object Detection Task의 경우 `*.json` 형식과, `*.txt` 형식으로 결과�
 |<img width="650" alt="image" src="https://github.com/user-attachments/assets/65c60ea1-2a50-4de9-b405-dc649f19018d" />|<img width="650" alt="image" src="https://github.com/user-attachments/assets/0341a9a9-3535-4016-bfe0-dd940ce09d17" />|
 |저장이 완료되면 결과 파일이 저장된 위치가 출력됩니다.|`*.json` 파일의 구조입니다. `class_id`, `class_name`, <br>`confidence`, `bbox`값이 저장되며, bbox 형식은 <br>`x1, y1, x2, y2`입니다.|
 
-**Export `*.txt`**
+#### Export as `*.txt`
 
 |<img alt="image" src="https://github.com/user-attachments/assets/652bf28d-eba2-4a06-a267-1f9574a10b99" />|<img alt="image" src="https://github.com/user-attachments/assets/afeb2dd9-5763-47e3-b0f4-1b901294c926" />|
 |:--|:--|
@@ -139,7 +139,7 @@ Instance Segmentation Task의 경우 `*.json` 형식과, `*.txt` 형식, 그리�
     * `class-wise`를 선택한 경우 클래스가 같은 객체의 마스크들을 하나의 이미지에 통합하여 저장합니다. 
     * `instance wise`인 경우 각각의 인스턴스의 마스크 이미지를 따로 저장합니다.
 
-**Export `*.json`**
+#### Export as `*.json`
 
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/910a9ecc-2124-4495-ad49-e18a6f7284b7" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/b1a0e4dc-207d-43e1-941b-81480425e9c5" />|
 |:--|:--|
@@ -149,7 +149,7 @@ Instance Segmentation Task의 경우 `*.json` 형식과, `*.txt` 형식, 그리�
 
 
 
-**Export `*.txt`**
+#### Export as `*.txt`**
 
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/7379bcdf-66d6-4d53-8d7b-47d0195a30cf" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/496fe57f-8939-4bec-8277-930bcccb0a89" />|
 |:--|:--|
@@ -157,7 +157,7 @@ Instance Segmentation Task의 경우 `*.json` 형식과, `*.txt` 형식, 그리�
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/ac2f5952-2f9d-416d-904f-9c6c713c631c" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/437dc4fd-3cff-4de9-9eaf-30c3a96beeb6" />|
 |설정한 위치에서 내보낸 `txt`파일들을 확인할 수 있습니다.|`txt`파일은  YOLO 형식으로 저장됩니다. `<class_id>`<br>`<confidence> <x1> <y1> <x2> <y2> ... <xn> <yn>` <br>형식이며, 상자 좌표는 정규화된 0에서 1사이의 값 입니다. <br>클래스 번호는 0부터 시작합니다.|
 
-**Export masks**
+#### Export masks (*.png)
 
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/50c3464e-49c5-46b0-94e9-9a3208e56879" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/9b6395b9-32a4-4840-9c58-36fb9f75174f" />|
 |:--|:--|
