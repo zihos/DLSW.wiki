@@ -8,7 +8,7 @@
 
 ## 1. Data Import
 
-### [1] Image Import
+### Image Import
 
 |<img width="650" alt="image" src="https://github.com/user-attachments/assets/4daff656-aced-4161-bd08-5da2f6c1ce69" />|
 |:--|
@@ -25,7 +25,7 @@
 ---
 
 ## 2. Data Labeling
-### [1] Setting
+### Setting
 #### Class (Label) 준비하기
 |<img width="800" alt="image" src="https://github.com/user-attachments/assets/fca6d72f-f4f1-4947-bdcf-5abcc371e1d2" />|
 |:--|
@@ -78,7 +78,7 @@
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/fe17f510-9573-4854-96e6-51d8a942b058" />
 
 
-### [2] Object Detection을 위한 BBox 라벨링 하기
+### Object Detection을 위한 BBox 라벨링 하기
 
 바운딩 박스 라벨링을 진행할 프로젝트를 생성하고, 위의 과정을 참고하여 이미지를 로드합니다.
 
@@ -106,7 +106,7 @@
 |다중 선택 예시|다중 복제 예시|
 
 
-### [3] Instance Segmentation을 위한 Mask 라벨링 하기
+### Instance Segmentation을 위한 Mask 라벨링 하기
 
 #### 객체 분할 (Instance Segmentation)을 위한 Mask 라벨링 준비하기
 | <img width="650" alt="image" src="https://github.com/user-attachments/assets/a044be28-2d2c-4f74-b972-45428299eaeb" /> | 
