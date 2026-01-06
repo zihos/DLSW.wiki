@@ -114,7 +114,7 @@ Object Detection Task의 경우 `*.json` 형식과, `*.txt` 형식으로 결과�
 * `JSON`파일의 경우 모든 결과가 하나의 파일에 통합되어, 이미지 파일 명을 `key`값으로 하여 `value`에 추론 결과들이 저장됩니다. 
 * `txt`파일의 경우 각 이미지에 대한 추론 결과가 각각의 `txt`파일에 생성되어 추론된 이미지 파일 개수만큼 결과 파일이 생성됩니다.
 
-**Export `*.json`**
+#### Export as `*.json`
 
 |<img width="650" alt="image" src="https://github.com/user-attachments/assets/1bdc4449-c1b5-44b6-bd54-75e8e0b9dd1c" />|<img width="650" alt="image" src="https://github.com/user-attachments/assets/fbe8c304-bb97-4d37-be5a-b1fa1653f7ff" />|
 |:--|:--|
