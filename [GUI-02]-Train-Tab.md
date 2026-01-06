@@ -11,6 +11,8 @@
 |:--|
 |**왼쪽 패널**<br>1. `Load Dataset`: `data.yaml` 경로 입력/선택. <br>2. `Dataset Preview`: 클래스 목록/개수, 이미지 수, 클래스별 라벨 수 미리보기.<br><br>**가운데 패널**<br>3. `Progress`: 모델  학습 진행률 표시바, `Logs`: 학습 로그 출력(에포크/손실/메트릭).<br><br>**오른쪽 패널**<br>4. `Training Parameters`: 태스크 선택(Object Detection/Instance Segmentation), Parameter 설정 (`model`, `imgsz`, `epochs`, `batch`, `workers`, `device`, `name`), 기타 옵션 설정 (cache / augment / resume). <br>5. `Model Training`: Train Start / Stop 버튼. <br>6. `Training Information`: 현재/최고 에포크, 손실, mAP(피트니스), seg loss 표시. `Show Chart`: 진행 중/완료 후 손실·mAP 차트 팝업. <br>7. `Export Model`: 학습된 모델 내보내기|
 
+---
+
 ### 1. Dataset Loading
 
 학습을 시작하기 전에, 라벨링이 완료된 프로젝트에서 생성된 `{dataset_name}.yaml` 파일이 존재해야합니다. 이 파일에는 이미지 경로, 클래스 목록 등 학습에 필요한 정보들이 포함되어있습니다.
@@ -33,7 +35,7 @@
 > - `images/` 및 `labels/` 폴더가 존재하는지
 > - 클래스 수 (`nc`) 와 클래스 이름 목록 (`names`)이 올바른지
 
-
+---
 
 ### 2. Training Parameters
 
@@ -73,6 +75,8 @@
 
 > 설정 후 `Training Parameters` 패널에서 값을 다시 확인하고, 필요한 경우 데이터/모델 경로가 올바른지 점검합니다.
 
+---
+
 ### 3. Model Training & Monitoring
 
 #### Model Training
@@ -101,7 +105,7 @@
 |:--:|:--:|
 |**Object Detection**|**Instance Segmentation**|
 
-
+---
 
 ### 4. Training Results & Model Export
 
