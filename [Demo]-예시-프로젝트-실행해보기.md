@@ -135,3 +135,5 @@
 
 
 ### 6. Export Model
+
+<img width="1140" height="989" alt="image" src="https://github.com/user-attachments/assets/f4503650-6fc2-4b38-99e0-695af3e16dec" />
