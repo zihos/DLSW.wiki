@@ -38,6 +38,7 @@
 
 ### 4. Train Model
 
+<img width="1392" height="933" alt="image" src="https://github.com/user-attachments/assets/d6fe58f9-4c08-4311-b388-49db53291bfe" />
 
 ### 5. Run Inference
 
