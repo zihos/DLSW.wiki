@@ -1,4 +1,5 @@
-[Object Detection]()
+[Object Detection](#object-detection-demo)
+
 [Instance Segmentation]()
 
 ## Object Detection Demo
@@ -9,7 +10,7 @@
 3. `import images`를 통해 `quickstart_images`의 모든 이미지를 업로드합니다.
 4. 아래의 캡쳐 이미지처럼 이미지들이 작업줄에 로드되면 `Upload Images` 완료입니다.
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/621b6871-bee2-438b-a5ca-d68e7161abb3" />
+    <img width="800" alt="image" src="https://github.com/user-attachments/assets/621b6871-bee2-438b-a5ca-d68e7161abb3" />
 
 ### 2. Label Data
 
@@ -24,7 +25,7 @@
 
 5. 아래의 캡쳐 이미지처럼 모든 이미지들이 라벨링 될 때까지 라벨링을 진행합니다.
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/8393aadb-8f70-460d-820c-4bac58b2f051" />
+    <img width="800" alt="image" src="https://github.com/user-attachments/assets/8393aadb-8f70-460d-820c-4bac58b2f051" />
 
 ### 3. Export New Dataset
 
@@ -32,3 +33,38 @@
 
     > 왼쪽 작업 이미지 리스트에 라벨링이 완료되지 않은 이미지가 있어도, 데이터셋 내보내기(New Dataset Export) 시 해당 이미지가 데이터셋 폴더로 그대로 복사되며, 동시에 빈 라벨 파일(라벨 정보 없는 빈 파일) 이 생성되어 데이터셋에 포함됩니다. <br>
     > 따라서 라벨링되지 않은 이미지를 데이터셋에 포함하지 않으려면, 내보내기 전에 작업줄에서 해당 이미지들을 선택한 뒤 삭제해야 합니다.
+
+
+### 4. Train Model
+
+
+### 5. Run Inference
+
+
+### 6. Export Model
+
+---
+
+## Instance Segmentation Demo
+### 1. Upload Images
+
+1. 새로운 프로젝트를 생성합니다.
+2. `~/DLSW/quickstart_images.zip` 압축을 풀어 테스트용 이미지를 준비합니다.
+3. `import images`를 통해 `quickstart_images`의 모든 이미지를 업로드합니다.
+4. 아래의 캡쳐 이미지처럼 이미지들이 작업줄에 로드되면 `Upload Images` 완료입니다.
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/621b6871-bee2-438b-a5ca-d68e7161abb3" />
+
+### 2. Label Data
+
+
+### 3. Export New Dataset
+
+
+### 4. Train Model
+
+
+### 5. Run Inference
+
+
+### 6. Export Model
