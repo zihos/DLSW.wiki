@@ -173,3 +173,6 @@ DLSW/
 |:--:|:--:|
 |**Objective Detection**|**Instance Segmentation**|
 
+---
+
+Next Step: [모델 추론하기]([GUI-03]-Infer-Tab)
