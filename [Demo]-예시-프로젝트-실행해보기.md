@@ -106,6 +106,7 @@
 ---
 
 ## Instance Segmentation Demo
+
 ### 1. Upload Images
 
 1. 새로운 프로젝트를 생성합니다.
@@ -113,9 +114,11 @@
 3. `import images`를 통해 `quickstart_images`의 모든 이미지를 업로드합니다.
 4. 아래의 캡쳐 이미지처럼 이미지들이 작업줄에 로드되면 `Upload Images` 완료입니다.
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/621b6871-bee2-438b-a5ca-d68e7161abb3" />
+    <img width="800" alt="image" src="https://github.com/user-attachments/assets/621b6871-bee2-438b-a5ca-d68e7161abb3" />
 
 ### 2. Label Data
+
+<img width="1436" height="930" alt="image" src="https://github.com/user-attachments/assets/ea4456ae-785e-4d8f-b1a3-fcad19de2162" />
 
 
 ### 3. Export New Dataset
