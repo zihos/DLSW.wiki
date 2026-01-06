@@ -141,7 +141,7 @@ Instance Segmentation Task의 경우 `*.json` 형식과, `*.txt` 형식, 그리�
 
 #### Export as `*.json`
 
-|<img width="500" alt="image" src="https://github.com/user-attachments/assets/910a9ecc-2124-4495-ad49-e18a6f7284b7" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/b1a0e4dc-207d-43e1-941b-81480425e9c5" />|
+|<img width="500" alt="image" src="https://github.com/user-attachments/assets/92161d8d-33ec-4406-b280-4c929d0bd610" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/b1a0e4dc-207d-43e1-941b-81480425e9c5" />|
 |:--|:--|
 |`Export *.json`버튼을 눌러 저장할 폴더 명 입력 후 `OK`버튼 클릭|저장할 `json`파일 명 입력 후 `Save`|
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/0f0b242f-f4e9-4b56-91e0-c59d89edf9e7" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/6b72860b-39a3-412d-8e4a-d0f70e7f604d" />|
