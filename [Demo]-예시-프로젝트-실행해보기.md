@@ -44,6 +44,7 @@
 
 ### 5. Run Inference
 
+<img width="1394" height="927" alt="image" src="https://github.com/user-attachments/assets/237b24a6-f32b-47f0-a363-082fa7300daa" />
 
 ### 6. Export Model
 
