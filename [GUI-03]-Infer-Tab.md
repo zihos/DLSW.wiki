@@ -149,7 +149,7 @@ Instance Segmentation Task의 경우 `*.json` 형식과, `*.txt` 형식, 그리�
 
 
 
-#### Export as `*.txt`**
+#### Export as `*.txt`
 
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/7379bcdf-66d6-4d53-8d7b-47d0195a30cf" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/496fe57f-8939-4bec-8277-930bcccb0a89" />|
 |:--|:--|
@@ -157,7 +157,7 @@ Instance Segmentation Task의 경우 `*.json` 형식과, `*.txt` 형식, 그리�
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/ac2f5952-2f9d-416d-904f-9c6c713c631c" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/437dc4fd-3cff-4de9-9eaf-30c3a96beeb6" />|
 |설정한 위치에서 내보낸 `txt`파일들을 확인할 수 있습니다.|`txt`파일은  YOLO 형식으로 저장됩니다. `<class_id>`<br>`<confidence> <x1> <y1> <x2> <y2> ... <xn> <yn>` <br>형식이며, 상자 좌표는 정규화된 0에서 1사이의 값 입니다. <br>클래스 번호는 0부터 시작합니다.|
 
-#### Export masks (*.png)
+#### Export masks (png)
 
 |<img width="500" alt="image" src="https://github.com/user-attachments/assets/50c3464e-49c5-46b0-94e9-9a3208e56879" />|<img width="500" alt="image" src="https://github.com/user-attachments/assets/9b6395b9-32a4-4840-9c58-36fb9f75174f" />|
 |:--|:--|
